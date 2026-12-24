@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Câu hỏi thường gặp – Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Câu hỏi thường gặp</small>
+        <h1>Câu hỏi thường gặp</h1>
+        <p>Giải đáp nhanh về báo giá, in logo, sản xuất và giao hàng</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <div class="quote-layout">
+          <div class="faq-list" id="faq-all-list"></div>
+
+          <aside>
+            <div class="side-card" style="background:var(--bg-alt)">
+              <h3>Chưa tìm thấy câu trả lời?</h3>
+              <p style="font-size:14px;color:var(--muted);margin-bottom:12px">Gọi hotline hoặc gửi yêu cầu, Hoàng Tâm sẽ hỗ trợ bạn.</p>
+              <a class="hotline-big" href="tel:0908600677">0908 600 677</a>
+              <a class="btn" href="bao-gia.html" style="width:100%">Gửi yêu cầu báo giá</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+      const el = document.getElementById("faq-all-list");
+
+      el.innerHTML = D.faqs
+        .map(
+          (f, i) => `
+          <div class="faq-item ${i === 0 ? "open" : ""}">
+            <button type="button" class="faq-q">
+              <span>${HT.escapeHtml(f.q)}</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-a">${HT.escapeHtml(f.a)}</div>
+          </div>`
+        )
+        .join("");
+
+      el.addEventListener("click", (e) => {
+        const q = e.target.closest(".faq-q");
+        if (q) q.parentElement.classList.toggle("open");
+      });
+    })();
+  </script>
+</body>
+</html>

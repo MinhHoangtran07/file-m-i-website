@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yêu cầu báo giá – Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Yêu cầu báo giá</small>
+        <h1>Yêu cầu báo giá</h1>
+        <p>Gửi thông tin, Hoàng Tâm tư vấn mẫu và báo giá nhanh cho doanh nghiệp</p>
+      </div>
+    </div>
+
+    <section class="alt">
+      <div class="w">
+        <div class="quote-layout">
+          <form class="fm" id="main-quote-form" novalidate>
+            <h2 style="font-size:22px;margin-bottom:4px">Thông tin yêu cầu</h2>
+            <div class="form-alert"></div>
+
+            <div class="fm-grid-2">
+              <label>Họ và tên <span class="req">*</span>
+                <input type="text" name="ten" placeholder="Nguyễn Văn A" data-required data-msg="Vui lòng nhập họ và tên">
+                <em class="er"></em>
+              </label>
+              <label>Số điện thoại <span class="req">*</span>
+                <input type="tel" name="sdt" placeholder="09xx xxx xxx" data-required data-msg="Vui lòng nhập số điện thoại">
+                <em class="er"></em>
+              </label>
+              <label>Email
+                <input type="email" name="email" placeholder="ten@congty.com.vn">
+                <em class="er"></em>
+              </label>
+              <label>Công ty / đơn vị
+                <input type="text" name="congty" placeholder="Tên công ty">
+              </label>
+              <label>Nhóm sản phẩm
+                <select name="nhom" id="quote-group-select">
+                  <option value="">Chọn nhóm sản phẩm</option>
+                </select>
+              </label>
+              <label>Số lượng dự kiến
+                <input type="text" name="soluong" placeholder="Ví dụ: 500 bộ">
+              </label>
+              <label>Ngày cần hàng
+                <input type="date" name="ngay">
+              </label>
+              <label>Ngân sách dự kiến (nếu có)
+                <input type="text" name="ngansach" placeholder="Ví dụ: theo ngân sách của đơn vị">
+              </label>
+            </div>
+
+            <label>Nội dung cần tư vấn <span class="req">*</span>
+              <textarea rows="4" name="noidung" id="quote-note" placeholder="Mô tả sản phẩm, dịp tặng, yêu cầu in logo…" data-required data-msg="Vui lòng nhập nội dung cần tư vấn"></textarea>
+              <em class="er"></em>
+            </label>
+
+            <label class="upload-box">
+              <input type="file" id="quote-logo-file" accept=".ai,.cdr,.pdf,.png,.jpg,.jpeg,.svg,.webp" hidden>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V5M7 10l5-5 5 5"/><path d="M5 19h14"/></svg>
+              <strong>Tải logo hoặc file thiết kế</strong>
+              <small id="quote-file-label">Bấm để chọn file (AI, CDR, PDF, PNG, JPG...)</small>
+            </label>
+
+            <label style="flex-direction:row;align-items:center;gap:10px;font-weight:400;cursor:pointer">
+              <input type="checkbox" name="vat" style="width:16px;height:16px">
+              <span>Tôi cần xuất hóa đơn VAT</span>
+            </label>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px">
+              <button type="submit" class="btn">Gửi yêu cầu báo giá</button>
+              <span style="font-size:13px;color:var(--muted)">Hoàng Tâm phản hồi trong giờ làm việc: 8h – 17h, thứ Hai đến thứ Bảy.</span>
+            </div>
+          </form>
+
+          <aside>
+            <div class="side-card">
+              <h3>Sau khi bạn gửi yêu cầu</h3>
+              <div class="step-row">
+                <span class="step-num">1</span>
+                <div><b>Tiếp nhận yêu cầu</b><p style="font-size:13.5px;color:var(--muted)">Hoàng Tâm liên hệ lại trong giờ làm việc</p></div>
+              </div>
+              <div class="step-row">
+                <span class="step-num">2</span>
+                <div><b>Tư vấn mẫu và chất liệu</b><p style="font-size:13.5px;color:var(--muted)">Gợi ý phương án theo ngân sách và dịp tặng</p></div>
+              </div>
+              <div class="step-row">
+                <span class="step-num">3</span>
+                <div><b>Báo giá và duyệt mẫu</b><p style="font-size:13.5px;color:var(--muted)">Chốt thiết kế rồi sản xuất, giao toàn quốc</p></div>
+              </div>
+            </div>
+
+            <div class="side-card">
+              <h3>Cần gấp? Gọi ngay</h3>
+              <a class="hotline-big" href="tel:0908600677">0908 600 677</a>
+              <div id="quote-key-staff"></div>
+            </div>
+
+            <div class="side-card">
+              <h3>Sản phẩm bạn quan tâm (<span data-basket-count>0</span>)</h3>
+              <div id="quote-basket-list"></div>
+              <a class="btn o" href="san-pham.html" style="width:100%;margin-top:12px">Xem danh mục sản phẩm</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <div class="cta">
+          <div>
+            <h2>Cần báo giá quà tặng cho doanh nghiệp?</h2>
+            <p>Gửi logo và số lượng, đội ngũ Hoàng Tâm sẽ tư vấn mẫu và báo giá nhanh.</p>
+          </div>
+          <a class="btn w-btn" href="tel:0908600677">Gọi 0908 600 677</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+
+      // Populate product group select
+      const sel = document.getElementById("quote-group-select");
+      D.groups.forEach((g) => {
+        const opt = document.createElement("option");
+        opt.value = g.slug;
+        opt.textContent = g.name;
+        sel.appendChild(opt);
+      });
+      const preGroup = HT.getParam("nhom");
+      if (preGroup) sel.value = preGroup;
+
+      // Key staff
+      document.getElementById("quote-key-staff").innerHTML = D.staff
+        .slice(0, 3)
+        .map(
+          (s) => `
+          <div class="staff-card">
+            <span class="staff-avatar">${HT.escapeHtml(s.initial)}</span>
+            <div>
+              <div style="font-weight:600;font-size:14px">${HT.escapeHtml(s.name)}</div>
+              <a href="tel:${s.phone.replace(/\s+/g, "")}" style="font-size:13.5px;color:var(--green)">${HT.escapeHtml(s.phone)}</a>
+            </div>
+          </div>`
+        )
+        .join("");
+
+      // File upload preview
+      const fileInput = document.getElementById("quote-logo-file");
+      const fileLabel = document.getElementById("quote-file-label");
+      fileInput.addEventListener("change", () => {
+        fileLabel.textContent = fileInput.files && fileInput.files[0] ? "Đã chọn: " + fileInput.files[0].name : "Bấm để chọn file (AI, CDR, PDF, PNG, JPG...)";
+      });
+
+      // Render Quote Basket
+      const basketEl = document.getElementById("quote-basket-list");
+      function renderBasket() {
+        const items = HT.getBasket();
+        if (!items.length) {
+          basketEl.innerHTML = `<p style="font-size:13.5px;color:var(--muted)">Chọn “Nhận báo giá” ở thẻ sản phẩm để thêm vào yêu cầu này.</p>`;
+          return;
+        }
+        basketEl.innerHTML = items
+          .map(
+            (item) => `
+            <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--bg-alt)">
+              <img src="${HT.escapeHtml(item.image)}" alt="" style="width:44px;height:44px;object-fit:cover;border-radius:6px;flex-shrink:0">
+              <div style="flex:1;min-width:0">
+                <div style="font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${HT.escapeHtml(item.title)}</div>
+                <small style="color:var(--muted);font-size:11.5px">${HT.escapeHtml(item.category)}</small>
+              </div>
+              <button type="button" data-remove-quote="${HT.escapeHtml(item.id)}" style="color:var(--red);font-size:16px;padding:4px" title="Xóa">×</button>
+            </div>`
+          )
+          .join("");
+      }
+
+      basketEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-remove-quote]");
+        if (!btn) return;
+        HT.removeFromQuote(btn.getAttribute("data-remove-quote"));
+        renderBasket();
+      });
+
+      window.addEventListener("ht:basket-change", renderBasket);
+
+      HT.bindForm("#main-quote-form", {
+        successMessage: "Đã gửi yêu cầu báo giá thành công! Đội ngũ Hoàng Tâm sẽ liên hệ tư vấn mẫu và báo giá trong giờ làm việc.",
+        onSuccess: () => {
+          fileLabel.textContent = "Bấm để chọn file (AI, CDR, PDF, PNG, JPG...)";
+          HT.saveBasket([]);
+          renderBasket();
+        }
+      });
+
+      renderBasket();
+    })();
+  </script>
+</body>
+</html>

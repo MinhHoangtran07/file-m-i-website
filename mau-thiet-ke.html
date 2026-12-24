@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mẫu thiết kế – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="designs">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Mẫu thiết kế</small>
+        <h1>Mẫu thiết kế</h1>
+        <p>Dịch vụ tư vấn thiết kế theo thương hiệu của bạn</p>
+      </div>
+    </div>
+
+    <section class="alt">
+      <div class="w">
+        <h2>Thư viện mẫu thiết kế</h2>
+        <p class="sub">Chọn nhóm để xem các mẫu đã thực hiện, bấm vào ảnh để phóng to hoặc “Nhận báo giá” để được tư vấn</p>
+
+        <div class="ch" id="design-filters">
+          <button type="button" class="on" data-filter="all">Tất cả</button>
+          <button type="button" data-filter="tet">Hộp quà Tết</button>
+          <button type="button" data-filter="trung-thu">Bánh Trung Thu</button>
+          <button type="button" data-filter="ao-mua">Áo mưa in logo</button>
+          <button type="button" data-filter="qua-tang">Quà tặng doanh nghiệp</button>
+          <button type="button" data-filter="in-an">In ấn gia công</button>
+        </div>
+
+        <div class="g4" id="design-grid"></div>
+
+        <div class="sc2">
+          <button type="button" class="btn o" id="design-more-btn">Xem thêm mẫu</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Quy trình thiết kế</h2>
+        <p class="sub">Bốn bước từ ý tưởng đến sản phẩm</p>
+        <div class="g4">
+          <div class="wy"><b>1</b><h3>Gửi yêu cầu</h3><p>Cung cấp logo, dịp tặng và ngân sách.</p></div>
+          <div class="wy"><b>2</b><h3>Tư vấn mẫu</h3><p>Gợi ý chất liệu, kiểu dáng phù hợp.</p></div>
+          <div class="wy"><b>3</b><h3>Duyệt thiết kế</h3><p>Chốt mẫu cùng đội ngũ Hoàng Tâm.</p></div>
+          <div class="wy"><b>4</b><h3>Sản xuất và giao</h3><p>Sản xuất tại xưởng, giao toàn quốc.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <h2>Nhóm mẫu tham khảo</h2>
+        <p class="sub">Chọn một nhóm để xem sản phẩm tương ứng</p>
+        <div class="g4">
+          <a class="pc" href="san-pham.html?nhom=hop-gio-qua-tet">
+            <div class="ph"><img src="assets/images/asset_f9b538677d77.png" alt="Hộp quà Tết" loading="lazy"></div>
+            <div class="pb"><h3>Hộp quà Tết</h3><span class="pr-label">Xem sản phẩm →</span></div>
+          </a>
+          <a class="pc" href="san-pham.html?nhom=qua-tang-trung-thu">
+            <div class="ph"><img src="assets/images/asset_e363d42171aa.png" alt="Hộp bánh Trung Thu" loading="lazy"></div>
+            <div class="pb"><h3>Hộp bánh Trung Thu</h3><span class="pr-label">Xem sản phẩm →</span></div>
+          </a>
+          <a class="pc" href="san-pham.html?danh-muc=ao-mua-vai-du-nhua">
+            <div class="ph"><img src="assets/images/asset_50dcb6ef6837.webp" alt="Áo mưa in logo" loading="lazy"></div>
+            <div class="pb"><h3>Áo mưa in logo</h3><span class="pr-label">Xem sản phẩm →</span></div>
+          </a>
+          <a class="pc" href="san-pham.html?nhom=qua-tang-doanh-nghiep">
+            <div class="ph"><img src="assets/images/asset_e8ef50ac7cc1.webp" alt="Quà tặng doanh nghiệp" loading="lazy"></div>
+            <div class="pb"><h3>Quà tặng doanh nghiệp</h3><span class="pr-label">Xem sản phẩm →</span></div>
+          </a>
+          <a class="pc" href="san-pham.html?nhom=in-an-gia-cong">
+            <div class="ph"><img src="assets/images/asset_53024f00c4cb.webp" alt="In ấn gia công" loading="lazy"></div>
+            <div class="pb"><h3>In ấn gia công</h3><span class="pr-label">Xem sản phẩm →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <div class="cta">
+          <div>
+            <h2>Cần báo giá quà tặng cho doanh nghiệp?</h2>
+            <p>Gửi logo và số lượng, Hoàng Tâm sẽ tư vấn mẫu và báo giá nhanh.</p>
+          </div>
+          <a class="btn w-btn" href="bao-gia.html">Nhận báo giá</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="design-modal">
+    <div class="modal-card">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-foot">
+        <div>
+          <strong id="modal-title"></strong>
+          <p id="modal-sub" style="font-size:13px;color:var(--muted)"></p>
+        </div>
+        <div class="bt">
+          <a class="btn sm" href="bao-gia.html">Nhận báo giá mẫu này</a>
+          <button type="button" class="btn sm o" id="modal-close">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const HT = window.HT;
+      const samples = [
+        { cat: "tet", title: "Set Quà Tết Cát Dương Vạn Phúc 2027", meta: "Hộp quà Tết · Giấy mỹ thuật ép kim", img: "assets/images/asset_c9873c186164.webp" },
+        { cat: "tet", title: "Hộp Quà Tết Song Dương Phú Quý 2027", meta: "Hộp quà Tết · In offset cán màng nhung", img: "assets/images/asset_6ff8c6788c8b.webp" },
+        { cat: "trung-thu", title: "Hộp Bánh Trung Thu 2 Bánh HT2-01", meta: "Bánh Trung Thu · Hộp cứng âm dương ép kim", img: "assets/images/asset_fe0dd1bbf866.webp" },
+        { cat: "trung-thu", title: "Hộp Bánh Trung Thu 2 Bánh HT2-03", meta: "Bánh Trung Thu · In logo thương hiệu", img: "assets/images/asset_0920afb86ce4.png" },
+        { cat: "ao-mua", title: "Áo Mưa Vải Dù Vietcombank", meta: "Áo mưa in logo · Vải dù chống thấm", img: "assets/images/asset_1b4fdc74c41e.jpg" },
+        { cat: "ao-mua", title: "Áo Mưa Cánh Dơi VietinBank", meta: "Áo mưa in logo · Vải dù vân tổ ong", img: "assets/images/asset_197409c25fcf.webp" },
+        { cat: "qua-tang", title: "Bộ Gift Set Sổ Bút Bình Giữ Nhiệt", meta: "Quà tặng doanh nghiệp · Khắc laser & ép kim", img: "assets/images/asset_4ce21765c30b.webp" },
+        { cat: "in-an", title: "Thiết Kế In Ấn Lịch Tết Độc Quyền", meta: "In ấn gia công · Lịch bàn & túi giấy", img: "assets/images/asset_e4e56552fb19.webp" },
+        { cat: "tet", title: "Hộp Quà Tết Khổng Tước Vinh Hoa 2027", meta: "Hộp quà Tết · Hộp cứng cao cấp", img: "assets/images/asset_1a15d3838e81.webp" },
+        { cat: "qua-tang", title: "Sổ Tay Tích Hợp Sạc Logo LED", meta: "Quà tặng doanh nghiệp · Da PU cao cấp", img: "assets/images/asset_8fc219fe51d3.png" },
+        { cat: "in-an", title: "Túi Giấy & Hộp Quà Đồng Bộ Thương Hiệu", meta: "In ấn gia công · Giấy Ivory ép kim", img: "assets/images/asset_8577b3b85993.jpg" },
+        { cat: "trung-thu", title: "Hộp Bánh Trung Thu 2 Bánh HT2-05", meta: "Bánh Trung Thu · Thiết kế hiện đại", img: "assets/images/asset_fcd6fb15538d.webp" }
+      ];
+
+      let activeFilter = "all";
+      let showAll = false;
+
+      const gridEl = document.getElementById("design-grid");
+      const moreBtn = document.getElementById("design-more-btn");
+      const filtersEl = document.getElementById("design-filters");
+      const modal = document.getElementById("design-modal");
+
+      function render() {
+        const filtered = activeFilter === "all" ? samples : samples.filter((s) => s.cat === activeFilter);
+        const visible = showAll ? filtered : filtered.slice(0, 8);
+        gridEl.innerHTML = visible
+          .map(
+            (s, i) => `
+            <div class="pc" style="cursor:pointer" data-open-design="${samples.indexOf(s)}">
+              <div class="ph" style="aspect-ratio:4/3"><img src="${s.img}" alt="${HT.escapeHtml(s.title)}" loading="lazy"></div>
+              <div class="pb">
+                <h3>${HT.escapeHtml(s.title)}</h3>
+                <div class="meta-line">${HT.escapeHtml(s.meta)}</div>
+              </div>
+            </div>`
+          )
+          .join("");
+        moreBtn.style.display = filtered.length > 8 && !showAll ? "inline-flex" : "none";
+      }
+
+      filtersEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-filter]");
+        if (!btn) return;
+        activeFilter = btn.getAttribute("data-filter");
+        showAll = false;
+        filtersEl.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === btn));
+        render();
+      });
+
+      moreBtn.addEventListener("click", () => {
+        showAll = true;
+        render();
+      });
+
+      gridEl.addEventListener("click", (e) => {
+        const card = e.target.closest("[data-open-design]");
+        if (!card) return;
+        const item = samples[Number(card.getAttribute("data-open-design"))];
+        if (!item) return;
+        document.getElementById("modal-img").src = item.img;
+        document.getElementById("modal-title").textContent = item.title;
+        document.getElementById("modal-sub").textContent = item.meta;
+        modal.classList.add("open");
+      });
+
+      document.getElementById("modal-close").addEventListener("click", () => modal.classList.remove("open"));
+      modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("open"); });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

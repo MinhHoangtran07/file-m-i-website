@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Năng lực đấu thầu – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <meta name="description" content="Hồ sơ năng lực đấu thầu của Công ty TNHH SX TM DV Hoàng Tâm: 319 gói thầu tham gia, 186 gói trúng thầu (58%), tổng giá trị 55,85 tỷ VNĐ (6/2020 – 9/2025).">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="bidding">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Năng lực đấu thầu</small>
+        <h1>Năng lực đấu thầu</h1>
+        <p>Hồ sơ năng lực của Công ty TNHH SX TM DV Hoàng Tâm</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <div class="g2" style="align-items:center">
+          <div>
+            <h2>Kinh nghiệm đấu thầu</h2>
+            <p style="margin-bottom:12px;color:var(--muted)">Hơn 6 năm tham gia đấu thầu trên Hệ thống mạng đấu thầu quốc gia (muasamcong.mpi.gov.vn), đặc biệt là các gói thầu của Công đoàn cơ sở, Ngân hàng, cơ quan, tổ chức và ban ngành nhà nước.</p>
+            <p style="color:var(--muted)">Doanh nghiệp hoạt động từ năm 2012, có xưởng sản xuất riêng tại TP.HCM, chủ động từ thiết kế, sản xuất đến giao hàng.</p>
+          </div>
+          <div class="st">
+            <div><b>319 gói</b><span>Tham gia, 6/2020 – 9/2025</span></div>
+            <div><b>186 gói</b><span>Trúng thầu</span></div>
+            <div><b>58%</b><span>Tỷ lệ trúng thầu</span></div>
+            <div><b>55,85 tỷ</b><span>Tổng giá trị thầu: 55.851.481.940 VNĐ</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <h2>Các gói thầu tiêu biểu</h2>
+        <p class="sub">Một số gói thầu Hoàng Tâm đã tham gia, theo hồ sơ năng lực</p>
+        <div class="g3" id="bid-packages"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Quy trình cung cấp cho dự án, gói thầu</h2>
+        <p class="sub">Sáu bước làm việc rõ ràng</p>
+        <div class="g3">
+          <div class="wy"><b>1</b><h3>Tiếp nhận yêu cầu</h3><p>Số lượng, quy cách, tiến độ.</p></div>
+          <div class="wy"><b>2</b><h3>Tư vấn và gửi mẫu</h3><p>Đề xuất sản phẩm phù hợp.</p></div>
+          <div class="wy"><b>3</b><h3>Báo giá</h3><p>Bảng giá chi tiết theo yêu cầu.</p></div>
+          <div class="wy"><b>4</b><h3>Ký hợp đồng</h3><p>Thống nhất điều khoản và tiến độ.</p></div>
+          <div class="wy"><b>5</b><h3>Sản xuất</h3><p>Kiểm soát chất lượng tại xưởng.</p></div>
+          <div class="wy"><b>6</b><h3>Giao hàng, nghiệm thu</h3><p>Giao đúng hạn, hỗ trợ sau bán.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <h2>Sản phẩm đã thực hiện</h2>
+        <p class="sub">Một số đơn hàng in logo tiêu biểu</p>
+        <div class="g4" id="bid-products"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <div class="em">
+          <h3>Cần hồ sơ năng lực đầy đủ?</h3>
+          <p>Liên hệ để nhận hồ sơ năng lực và tư vấn cho gói thầu của bạn.</p>
+          <div class="bt" style="justify-content:center;margin-top:14px">
+            <a class="btn" href="bao-gia.html?yeu-cau=ho-so-nang-luc">Yêu cầu hồ sơ năng lực</a>
+            <a class="btn o" href="tel:0908600677">Gọi 0908 600 677</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+
+      document.getElementById("bid-packages").innerHTML = D.projects
+        .map(
+          (pr) => `
+          <div class="nw">
+            <div class="nw-img"><img src="${pr.image}" alt="${HT.escapeHtml(pr.client)}" loading="lazy"></div>
+            <small>${HT.escapeHtml(pr.category)} · ${HT.escapeHtml(pr.quantity)}</small>
+            <h3>${HT.escapeHtml(pr.client.toUpperCase())}</h3>
+            <table class="tb" style="margin-top:auto">
+              <tbody>
+                <tr><td>Giá gói thầu</td><td>${HT.escapeHtml(pr.bidTotal)}</td></tr>
+                <tr><td>Giá tham gia</td><td>${HT.escapeHtml(pr.bidWin)}</td></tr>
+                ${pr.competitors ? `<tr><td>Cạnh tranh</td><td>${HT.escapeHtml(pr.competitors)}</td></tr>` : ""}
+                <tr><td>Thực hiện</td><td>${HT.escapeHtml(pr.duration)}</td></tr>
+              </tbody>
+            </table>
+          </div>`
+        )
+        .join("");
+
+      const bidProds = D.products.filter((p) => p.category.includes("Áo mưa")).slice(0, 4);
+      document.getElementById("bid-products").innerHTML = bidProds
+        .map((p) => HT.renderProductCard(p, { showQuoteBtn: true }))
+        .join("");
+    })();
+  </script>
+</body>
+</html>

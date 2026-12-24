@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuyển dụng – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Tuyển dụng</small>
+        <h1>Tuyển dụng</h1>
+        <p>Cùng Hoàng Tâm phát triển trong lĩnh vực quà tặng doanh nghiệp và in ấn</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <h2 style="margin-bottom:20px">Vì sao làm việc cùng Hoàng Tâm</h2>
+        <div class="g3">
+          <div class="wy"><b>1</b><h3>Môi trường gắn kết</h3><p>Đội ngũ hơn 13 năm kinh nghiệm, hỗ trợ đào tạo quy trình sản xuất &amp; tư vấn khách hàng B2B.</p></div>
+          <div class="wy"><b>2</b><h3>Thu nhập minh bạch</h3><p>Lương cơ bản + thưởng doanh số / hiệu suất theo từng đơn hàng và dịp lễ Tết.</p></div>
+          <div class="wy"><b>3</b><h3>Phát triển bền vững</h3><p>Cơ hội đồng hành cùng các dự án lớn cho ngân hàng, tập đoàn và công đoàn cơ sở.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <h2 style="margin-bottom:20px">Vị trí đang tuyển</h2>
+        <div class="job-row">
+          <div>
+            <h3>Nhân viên Kinh doanh Quà tặng Doanh nghiệp (B2B)</h3>
+            <p>Văn phòng TP.HCM · Toàn thời gian · Thu nhập thỏa thuận + hoa hồng</p>
+          </div>
+          <button type="button" class="btn o sm" data-apply-role="Nhân viên Kinh doanh B2B">Ứng tuyển</button>
+        </div>
+        <div class="job-row">
+          <div>
+            <h3>Nhân viên Thiết kế Đồ họa / In ấn</h3>
+            <p>Văn phòng TP.HCM · Toàn thời gian · Thành thạo AI, Photoshop, Corel</p>
+          </div>
+          <button type="button" class="btn o sm" data-apply-role="Nhân viên Thiết kế Đồ họa">Ứng tuyển</button>
+        </div>
+        <div class="job-row">
+          <div>
+            <h3>Nhân viên Kinh doanh Giấy in nhiệt HATAMI</h3>
+            <p>TP.HCM &amp; các tỉnh · Toàn thời gian · Phát triển đại lý, chuỗi bán lẻ</p>
+          </div>
+          <button type="button" class="btn o sm" data-apply-role="Nhân viên Kinh doanh Giấy in nhiệt HATAMI">Ứng tuyển</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="apply-section">
+      <div class="w">
+        <div style="max-width:720px">
+          <form class="fm" id="career-form" novalidate>
+            <h2 style="margin-bottom:4px">Gửi hồ sơ ứng tuyển</h2>
+            <div class="form-alert"></div>
+            <div class="fm-grid-2">
+              <label>Họ và tên <span class="req">*</span>
+                <input type="text" name="ten" placeholder="Nguyễn Văn A" data-required data-msg="Vui lòng nhập họ và tên">
+                <em class="er"></em>
+              </label>
+              <label>Số điện thoại <span class="req">*</span>
+                <input type="tel" name="sdt" placeholder="09xx xxx xxx" data-required data-msg="Vui lòng nhập số điện thoại">
+                <em class="er"></em>
+              </label>
+              <label>Email <span class="req">*</span>
+                <input type="email" name="email" placeholder="ten@email.com" data-required data-msg="Vui lòng nhập email">
+                <em class="er"></em>
+              </label>
+              <label>Vị trí ứng tuyển
+                <select name="vitri" id="career-role">
+                  <option value="">Chọn vị trí</option>
+                  <option value="Nhân viên Kinh doanh B2B">Nhân viên Kinh doanh B2B</option>
+                  <option value="Nhân viên Thiết kế Đồ họa">Nhân viên Thiết kế Đồ họa</option>
+                  <option value="Nhân viên Kinh doanh Giấy in nhiệt HATAMI">Nhân viên Kinh doanh Giấy in nhiệt HATAMI</option>
+                </select>
+              </label>
+            </div>
+            <label class="upload-box">
+              <input type="file" id="cv-file" accept=".pdf,.doc,.docx" hidden>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8"><path d="M12 16V5M7 10l5-5 5 5"/><path d="M5 19h14"/></svg>
+              <strong>Tải CV của bạn</strong>
+              <small id="cv-file-label">Bấm để chọn file PDF, DOC, DOCX</small>
+            </label>
+            <div>
+              <button class="btn" type="submit">Gửi hồ sơ</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const roleSelect = document.getElementById("career-role");
+      document.querySelectorAll("[data-apply-role]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          roleSelect.value = btn.getAttribute("data-apply-role");
+          document.getElementById("apply-section").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      const cvInput = document.getElementById("cv-file");
+      const cvLabel = document.getElementById("cv-file-label");
+      cvInput.addEventListener("change", () => {
+        cvLabel.textContent = cvInput.files && cvInput.files[0] ? "Đã chọn: " + cvInput.files[0].name : "Bấm để chọn file PDF, DOC, DOCX";
+      });
+
+      window.HT.bindForm("#career-form", {
+        successMessage: "Hồ sơ ứng tuyển của bạn đã được gửi thành công! Bộ phận nhân sự Hoàng Tâm sẽ liên hệ sớm.",
+        onSuccess: () => { cvLabel.textContent = "Bấm để chọn file PDF, DOC, DOCX"; }
+      });
+    })();
+  </script>
+</body>
+</html>
