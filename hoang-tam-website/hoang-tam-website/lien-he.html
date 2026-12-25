@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="contact">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Liên hệ</small>
+        <h1>Liên hệ</h1>
+        <p>Hoàng Tâm luôn sẵn sàng tư vấn</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <div class="g2">
+          <div>
+            <h2 style="margin-bottom:14px">Thông tin liên hệ</h2>
+            <table class="tb" style="margin-bottom:28px">
+              <tbody>
+                <tr><td>Hotline</td><td><a href="tel:0908600677">0908 600 677</a></td></tr>
+                <tr><td>Kinh doanh</td><td><a href="tel:0938689776">0938 689 776</a></td></tr>
+                <tr><td>Email</td><td><a href="mailto:cskh@hoangtam.com.vn">cskh@hoangtam.com.vn</a></td></tr>
+                <tr><td>Trụ sở</td><td>Số 3 Đường số 12, P. Bình Trị Đông, TP.HCM</td></tr>
+                <tr><td>Văn phòng</td><td>26 Hoàng Kế Viêm, P. Bảy Hiền, TP.HCM</td></tr>
+                <tr><td>Xưởng</td><td>132B Lý Thánh Tông, P. Phú Thạnh, TP.HCM</td></tr>
+                <tr><td>Giờ làm việc</td><td>8h – 17h, thứ Hai đến thứ Bảy</td></tr>
+              </tbody>
+            </table>
+
+            <h2 style="margin-bottom:14px">Đội ngũ kinh doanh</h2>
+            <table class="tb">
+              <tbody id="contact-staff-rows"></tbody>
+            </table>
+          </div>
+
+          <div>
+            <h2 style="margin-bottom:14px">Gửi yêu cầu báo giá</h2>
+            <form class="fm" id="contact-form" novalidate>
+              <div class="form-alert"></div>
+              <label>Họ và tên <span class="req">*</span>
+                <input name="ten" type="text" placeholder="Nguyễn Văn A" data-required data-msg="Vui lòng nhập họ và tên">
+                <em class="er"></em>
+              </label>
+              <label>Số điện thoại <span class="req">*</span>
+                <input name="sdt" type="tel" placeholder="09xx xxx xxx" data-required data-msg="Vui lòng nhập số điện thoại">
+                <em class="er"></em>
+              </label>
+              <label>Email
+                <input name="email" type="email" placeholder="ten@congty.com.vn">
+                <em class="er"></em>
+              </label>
+              <label>Nội dung cần tư vấn <span class="req">*</span>
+                <textarea rows="5" name="nd" placeholder="Mô tả sản phẩm, số lượng dự kiến, yêu cầu in logo..." data-required data-msg="Vui lòng nhập nội dung cần tư vấn"></textarea>
+                <em class="er"></em>
+              </label>
+              <button class="btn" type="submit">Gửi yêu cầu</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <div class="map-box">
+          <h3>Bản đồ</h3>
+          <div class="map-tabs" id="map-tabs">
+            <button type="button" class="on" data-loc="hq">Trụ sở</button>
+            <button type="button" data-loc="office">Văn phòng</button>
+            <button type="button" data-loc="factory">Xưởng sản xuất</button>
+          </div>
+          <div class="map-frame" id="map-display"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+
+      document.getElementById("contact-staff-rows").innerHTML = D.staff
+        .map(
+          (s) => `
+          <tr>
+            <td>${HT.escapeHtml(s.name)}</td>
+            <td><a href="tel:${s.phone.replace(/\s+/g, "")}">${HT.escapeHtml(s.phone)}</a></td>
+          </tr>`
+        )
+        .join("");
+
+      const locations = {
+        hq: {
+          title: "Trụ sở chính Hoàng Tâm",
+          address: D.company.hqAddress,
+          query: encodeURIComponent("Số 3 Đường số 12, Bình Trị Đông, Bình Tân, TP.HCM")
+        },
+        office: {
+          title: "Văn phòng giao dịch Hoàng Tâm",
+          address: D.company.officeAddress,
+          query: encodeURIComponent("26 Hoàng Kế Viêm, Tân Bình, TP.HCM")
+        },
+        factory: {
+          title: "Xưởng sản xuất Hoàng Tâm",
+          address: D.company.factoryAddress,
+          query: encodeURIComponent("132B Lý Thánh Tông, Phú Thạnh, Tân Phú, TP.HCM")
+        }
+      };
+
+      const mapDisplay = document.getElementById("map-display");
+      const mapTabs = document.getElementById("map-tabs");
+
+      function renderMap(key) {
+        const loc = locations[key] || locations.hq;
+        mapDisplay.innerHTML = `
+          <div style="padding:20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:#fff;border-bottom:1px solid var(--border)">
+            <div>
+              <strong>${HT.escapeHtml(loc.title)}</strong>
+              <p style="font-size:14px;color:var(--muted);margin-top:2px">${HT.escapeHtml(loc.address)}</p>
+            </div>
+            <a class="btn sm o" href="https://maps.google.com/?q=${loc.query}" target="_blank" rel="noopener">Mở trên Google Maps ↗</a>
+          </div>
+          <iframe title="${HT.escapeHtml(loc.title)}" src="https://maps.google.com/maps?q=${loc.query}&t=&z=15&ie=UTF8&iwloc=&output=embed" style="width:100%;height:320px;border:0;display:block" loading="lazy"></iframe>
+        `;
+      }
+
+      mapTabs.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-loc]");
+        if (!btn) return;
+        mapTabs.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === btn));
+        renderMap(btn.getAttribute("data-loc"));
+      });
+
+      renderMap("hq");
+
+      HT.bindForm("#contact-form", {
+        successMessage: "Đã gửi yêu cầu thành công! Đội ngũ kinh doanh Hoàng Tâm sẽ liên hệ lại với bạn sớm nhất."
+      });
+    })();
+  </script>
+</body>
+</html>

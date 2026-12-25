@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="products">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb" id="cat-breadcrumb"><a href="index.html">Trang chủ</a> / Sản phẩm</small>
+        <h1 id="cat-title">Tất cả sản phẩm</h1>
+        <p id="cat-subtitle">Quà tặng doanh nghiệp, in ấn gia công, quà Tết, Trung Thu và giấy in nhiệt HATAMI</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <!-- Parent Group Filter Pills -->
+        <div class="ch" id="group-chips"></div>
+
+        <!-- Subcategory 4-Column Box (when a group with subcategories is selected) -->
+        <div class="subcat-box" id="subcat-panel" style="display:none"></div>
+
+        <!-- Toolbar -->
+        <div class="catalog-toolbar">
+          <span id="product-count" style="color:var(--muted);font-size:14px">0 sản phẩm</span>
+          <input type="search" id="product-search" class="search-input" placeholder="Tìm theo tên sản phẩm...">
+          <select id="product-sort" class="sort-select" aria-label="Sắp xếp sản phẩm">
+            <option value="default">Sắp xếp: Mặc định</option>
+            <option value="az">Tên A → Z</option>
+            <option value="za">Tên Z → A</option>
+          </select>
+        </div>
+
+        <!-- Product Grid (2 rows x 5 columns = 10 products per page) -->
+        <div class="g5" id="product-grid"></div>
+
+        <!-- Pagination -->
+        <nav class="pagination" id="pagination" aria-label="Phân trang sản phẩm" style="display:none"></nav>
+
+        <!-- Empty / Consulting State -->
+        <div class="em" id="empty-state" style="display:none;margin-top:20px">
+          <h3>Sản phẩm thuộc danh mục này đang được cập nhật mẫu mới</h3>
+          <p>Hoàng Tâm nhận thiết kế và sản xuất theo mẫu riêng với mọi số lượng. Liên hệ để nhận catalogue &amp; báo giá nhanh.</p>
+          <div class="bt" style="justify-content:center">
+            <a class="btn" href="bao-gia.html">Gửi yêu cầu báo giá</a>
+            <a class="btn o" href="san-pham.html">Xem tất cả sản phẩm</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+
+      const PAGE_SIZE = 10;
+      let activeGroupSlug = HT.getParam("nhom");
+      let activeSubSlug = HT.getParam("danh-muc");
+      let currentPage = Math.max(1, parseInt(HT.getParam("trang"), 10) || 1);
+      let searchQuery = "";
+      let sortMode = "default";
+
+      // Resolve parent group if subcategory is passed in URL
+      if (activeSubSlug && !activeGroupSlug) {
+        const owner = D.groups.find((g) => g.subcategories.some((s) => HT.slugify(s) === activeSubSlug));
+        if (owner) activeGroupSlug = owner.slug;
+      }
+
+      const groupChipsEl = document.getElementById("group-chips");
+      const subcatPanelEl = document.getElementById("subcat-panel");
+      const gridEl = document.getElementById("product-grid");
+      const paginationEl = document.getElementById("pagination");
+      const toolbarEl = document.querySelector(".catalog-toolbar");
+      const countEl = document.getElementById("product-count");
+      const emptyEl = document.getElementById("empty-state");
+      const searchEl = document.getElementById("product-search");
+      const sortEl = document.getElementById("product-sort");
+      const titleEl = document.getElementById("cat-title");
+      const subEl = document.getElementById("cat-subtitle");
+      const bcEl = document.getElementById("cat-breadcrumb");
+
+      function syncUrl() {
+        if (!window.history || !window.history.replaceState) return;
+        const url = new URL(window.location.href);
+        if (activeGroupSlug) url.searchParams.set("nhom", activeGroupSlug);
+        else url.searchParams.delete("nhom");
+        if (activeSubSlug) url.searchParams.set("danh-muc", activeSubSlug);
+        else url.searchParams.delete("danh-muc");
+        if (currentPage > 1) url.searchParams.set("trang", String(currentPage));
+        else url.searchParams.delete("trang");
+        window.history.replaceState({}, "", url.toString());
+      }
+
+      function renderGroupChips() {
+        groupChipsEl.innerHTML =
+          `<button type="button" class="${!activeGroupSlug ? "on" : ""}" data-group="">Tất cả</button>` +
+          D.groups
+            .map(
+              (g) =>
+                `<button type="button" class="${activeGroupSlug === g.slug ? "on" : ""}" data-group="${g.slug}">${HT.escapeHtml(g.name)}</button>`
+            )
+            .join("");
+      }
+
+      function renderSubcatChips() {
+        const groupObj = D.groups.find((g) => g.slug === activeGroupSlug);
+        if (!groupObj || !groupObj.subcategories.length) {
+          subcatPanelEl.style.display = "none";
+          subcatPanelEl.innerHTML = "";
+          return;
+        }
+        subcatPanelEl.style.display = "block";
+        const clearBtn = activeSubSlug
+          ? `<button type="button" class="subcat-clear" data-sub="">Xem tất cả ${HT.escapeHtml(groupObj.name)} ×</button>`
+          : "";
+        subcatPanelEl.innerHTML = `
+          <div class="subcat-box-head">
+            <strong>${HT.escapeHtml(groupObj.name)} (${groupObj.subcategories.length} danh mục con)</strong>
+            ${clearBtn}
+          </div>
+          <div class="subcat-grid">
+            ${groupObj.subcategories
+              .map((sub) => {
+                const sSlug = HT.slugify(sub);
+                const isOn = activeSubSlug === sSlug;
+                const iconBg = isOn ? "" : ` style="background:${groupObj.color}"`;
+                return `
+                  <button type="button" class="subcat-card${isOn ? " on" : ""}" data-sub="${sSlug}">
+                    <span class="ci"${iconBg}>
+                      <svg viewBox="0 0 24 24">${HT.getCategorySvg(sub)}</svg>
+                    </span>
+                    <span>${HT.escapeHtml(sub)}</span>
+                  </button>`;
+              })
+              .join("")}
+          </div>
+        `;
+      }
+
+      function updateHeader() {
+        const groupObj = D.groups.find((g) => g.slug === activeGroupSlug);
+        let subName = "";
+        if (activeSubSlug && groupObj) {
+          subName = groupObj.subcategories.find((s) => HT.slugify(s) === activeSubSlug) || "";
+        } else if (activeSubSlug) {
+          for (const g of D.groups) {
+            const found = g.subcategories.find((s) => HT.slugify(s) === activeSubSlug);
+            if (found) { subName = found; break; }
+          }
+        }
+
+        if (subName) {
+          titleEl.textContent = subName;
+          subEl.textContent = groupObj ? "Thuộc nhóm " + groupObj.name + " · In logo theo yêu cầu" : "Sản phẩm Hoàng Tâm";
+          bcEl.innerHTML = `<a href="index.html">Trang chủ</a> / <a href="san-pham.html">Sản phẩm</a> / ${HT.escapeHtml(subName)}`;
+          document.title = subName + " – Sản phẩm Hoàng Tâm";
+        } else if (groupObj) {
+          titleEl.textContent = groupObj.name;
+          subEl.textContent = "Các dòng sản phẩm thuộc nhóm " + groupObj.name;
+          bcEl.innerHTML = `<a href="index.html">Trang chủ</a> / <a href="san-pham.html">Sản phẩm</a> / ${HT.escapeHtml(groupObj.name)}`;
+          document.title = groupObj.name + " – Sản phẩm Hoàng Tâm";
+        } else {
+          titleEl.textContent = "Tất cả sản phẩm";
+          subEl.textContent = "Quà tặng doanh nghiệp, in ấn gia công, quà Tết, Trung Thu và giấy in nhiệt HATAMI";
+          bcEl.innerHTML = `<a href="index.html">Trang chủ</a> / Sản phẩm`;
+          document.title = "Tất cả sản phẩm – Hoàng Tâm";
+        }
+      }
+
+      function renderProducts() {
+        const groupObj = D.groups.find((g) => g.slug === activeGroupSlug);
+        let list = D.products.slice();
+
+        if (activeSubSlug) {
+          list = list.filter((p) => HT.slugify(p.category) === activeSubSlug);
+        } else if (groupObj) {
+          list = list.filter((p) => HT.slugify(p.group) === groupObj.slug);
+        }
+
+        if (searchQuery.trim()) {
+          const q = searchQuery.trim().toLowerCase();
+          list = list.filter(
+            (p) =>
+              p.title.toLowerCase().includes(q) ||
+              p.category.toLowerCase().includes(q) ||
+              (p.meta && p.meta.toLowerCase().includes(q))
+          );
+        }
+
+        if (sortMode === "az") {
+          list.sort((a, b) => a.title.localeCompare(b.title, "vi"));
+        } else if (sortMode === "za") {
+          list.sort((a, b) => b.title.localeCompare(a.title, "vi"));
+        }
+
+        const total = list.length;
+        const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+        if (currentPage > totalPages) currentPage = totalPages;
+        if (currentPage < 1) currentPage = 1;
+
+        if (!total) {
+          countEl.textContent = "0 sản phẩm";
+          gridEl.innerHTML = "";
+          paginationEl.style.display = "none";
+          paginationEl.innerHTML = "";
+          emptyEl.style.display = "block";
+          return;
+        }
+
+        const start = (currentPage - 1) * PAGE_SIZE;
+        const end = Math.min(start + PAGE_SIZE, total);
+        const pageItems = list.slice(start, end);
+
+        countEl.textContent =
+          total > PAGE_SIZE
+            ? `Hiển thị ${start + 1}–${end} / ${total} sản phẩm (Trang ${currentPage}/${totalPages})`
+            : `${total} sản phẩm`;
+
+        emptyEl.style.display = "none";
+        gridEl.innerHTML = pageItems.map((p) => HT.renderProductCard(p, { showMeta: true, showQuoteBtn: true })).join("");
+
+        renderPagination(totalPages);
+      }
+
+      function renderPagination(totalPages) {
+        if (totalPages <= 1) {
+          paginationEl.style.display = "none";
+          paginationEl.innerHTML = "";
+          return;
+        }
+
+        const pages = [];
+        for (let p = 1; p <= totalPages; p++) {
+          if (p === 1 || p === totalPages || (p >= currentPage - 1 && p <= currentPage + 1)) {
+            pages.push(p);
+          } else if (pages[pages.length - 1] !== "...") {
+            pages.push("...");
+          }
+        }
+
+        const prevBtn = `<button type="button" class="page-btn" data-page="${currentPage - 1}" ${currentPage === 1 ? "disabled" : ""} aria-label="Trang trước">‹ Trước</button>`;
+        const nextBtn = `<button type="button" class="page-btn" data-page="${currentPage + 1}" ${currentPage === totalPages ? "disabled" : ""} aria-label="Trang sau">Sau ›</button>`;
+        const numBtns = pages
+          .map((p) =>
+            p === "..."
+              ? `<span class="page-ellipsis">…</span>`
+              : `<button type="button" class="page-btn${p === currentPage ? " on" : ""}" data-page="${p}" ${p === currentPage ? 'aria-current="page"' : ""}>${p}</button>`
+          )
+          .join("");
+
+        paginationEl.innerHTML = prevBtn + numBtns + nextBtn;
+        paginationEl.style.display = "flex";
+      }
+
+      function refresh() {
+        renderGroupChips();
+        renderSubcatChips();
+        updateHeader();
+        renderProducts();
+        syncUrl();
+      }
+
+      groupChipsEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-group]");
+        if (!btn) return;
+        activeGroupSlug = btn.getAttribute("data-group");
+        activeSubSlug = "";
+        currentPage = 1;
+        refresh();
+      });
+
+      subcatPanelEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-sub]");
+        if (!btn) return;
+        const nextSub = btn.getAttribute("data-sub");
+        activeSubSlug = activeSubSlug === nextSub ? "" : nextSub;
+        currentPage = 1;
+        refresh();
+      });
+
+      searchEl.addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        currentPage = 1;
+        renderProducts();
+        syncUrl();
+      });
+
+      sortEl.addEventListener("change", (e) => {
+        sortMode = e.target.value;
+        currentPage = 1;
+        renderProducts();
+        syncUrl();
+      });
+
+      paginationEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-page]");
+        if (!btn || btn.disabled) return;
+        const nextPage = parseInt(btn.getAttribute("data-page"), 10);
+        if (!nextPage || nextPage === currentPage) return;
+        currentPage = nextPage;
+        renderProducts();
+        syncUrl();
+        if (toolbarEl) {
+          toolbarEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      refresh();
+    })();
+  </script>
+</body>
+</html>

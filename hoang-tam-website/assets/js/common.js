@@ -214,33 +214,64 @@
             </button>
           </div>
         </div>
-        <div class="mobile-drawer" id="ht-mobile-drawer">
-          <a href="gioi-thieu.html" class="${active === "about" ? "on" : ""}">Giới thiệu</a>
-          <a href="san-pham.html" class="${active === "products" ? "on" : ""}">Sản phẩm</a>
-          <div class="mobile-sublinks">
-            ${DATA.groups.map((g) => `<a href="san-pham.html?nhom=${g.slug}">• ${escapeHtml(g.name)}</a>`).join("")}
-            <a href="san-pham.html">• Xem tất cả sản phẩm</a>
-          </div>
-          <a href="giay-nhiet-hatami.html" class="${active === "hatami" ? "on" : ""}">Giấy nhiệt HATAMI</a>
-          <a href="du-an.html" class="${isCapabilityActive ? "on" : ""}">Dự án &amp; Năng lực</a>
-          <div class="mobile-sublinks">
-            <a href="du-an.html" class="${active === "projects" ? "on" : ""}">• Dự án</a>
-            <a href="nang-luc-dau-thau.html" class="${active === "bidding" ? "on" : ""}">• Năng lực đấu thầu</a>
-            <a href="mau-thiet-ke.html" class="${active === "designs" ? "on" : ""}">• Mẫu thiết kế</a>
-          </div>
-          <a href="tin-tuc.html" class="${active === "news" ? "on" : ""}">Tin tức</a>
-          <a href="lien-he.html" class="${active === "contact" ? "on" : ""}">Liên hệ</a>
-          <div class="mobile-sublinks">
-            <a href="qua-tang-theo-dip.html">• Quà tặng theo dịp</a>
-            <a href="quy-trinh-dat-hang.html">• Quy trình đặt hàng</a>
-            <a href="cau-hoi-thuong-gap.html">• Câu hỏi thường gặp</a>
-            <a href="tuyen-dung.html">• Tuyển dụng</a>
-            <a href="chinh-sach.html">• Chính sách</a>
-          </div>
-          <div style="margin-top:12px">
-            <a href="bao-gia.html" class="btn" style="width:100%">Nhận báo giá</a>
+        <div class="mobile-drawer" id="ht-mobile-drawer" aria-hidden="true">
+          <nav class="m-nav" aria-label="Menu di động">
+            <a href="gioi-thieu.html" class="m-link${active === "about" ? " on" : ""}">Giới thiệu</a>
+
+            <div class="m-acc">
+              <div class="m-acc-head">
+                <a href="san-pham.html" class="m-link${active === "products" ? " on" : ""}">Sản phẩm</a>
+                <button type="button" class="m-acc-toggle" data-m-acc="products" aria-expanded="false" aria-label="Mở danh mục sản phẩm">
+                  <svg class="m-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+              </div>
+              <div class="m-acc-panel" data-m-panel="products">
+                ${DATA.groups.map((g) => `<a href="san-pham.html?nhom=${g.slug}">${escapeHtml(g.name)}</a>`).join("")}
+                <a href="san-pham.html" class="m-all">Xem tất cả sản phẩm →</a>
+              </div>
+            </div>
+
+            <a href="giay-nhiet-hatami.html" class="m-link${active === "hatami" ? " on" : ""}">Giấy nhiệt HATAMI</a>
+
+            <div class="m-acc">
+              <div class="m-acc-head">
+                <a href="du-an.html" class="m-link${isCapabilityActive ? " on" : ""}">Dự án &amp; Năng lực</a>
+                <button type="button" class="m-acc-toggle" data-m-acc="capability" aria-expanded="false" aria-label="Mở menu Dự án & Năng lực">
+                  <svg class="m-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+              </div>
+              <div class="m-acc-panel" data-m-panel="capability">
+                <a href="du-an.html" class="${active === "projects" ? "on" : ""}">Dự án</a>
+                <a href="nang-luc-dau-thau.html" class="${active === "bidding" ? "on" : ""}">Năng lực đấu thầu</a>
+                <a href="mau-thiet-ke.html" class="${active === "designs" ? "on" : ""}">Mẫu thiết kế</a>
+              </div>
+            </div>
+
+            <a href="tin-tuc.html" class="m-link${active === "news" ? " on" : ""}">Tin tức</a>
+
+            <div class="m-acc">
+              <div class="m-acc-head">
+                <a href="lien-he.html" class="m-link${active === "contact" ? " on" : ""}">Liên hệ</a>
+                <button type="button" class="m-acc-toggle" data-m-acc="more" aria-expanded="false" aria-label="Mở menu khác">
+                  <svg class="m-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+              </div>
+              <div class="m-acc-panel" data-m-panel="more">
+                <a href="qua-tang-theo-dip.html">Quà tặng theo dịp</a>
+                <a href="quy-trinh-dat-hang.html">Quy trình đặt hàng</a>
+                <a href="cau-hoi-thuong-gap.html">Câu hỏi thường gặp</a>
+                <a href="tuyen-dung.html">Tuyển dụng</a>
+                <a href="chinh-sach.html">Chính sách</a>
+              </div>
+            </div>
+          </nav>
+
+          <div class="m-actions">
+            <a href="${c.hotlineHref}" class="btn out">Gọi ${c.hotline}</a>
+            <a href="bao-gia.html" class="btn">Nhận báo giá</a>
           </div>
         </div>
+        <div class="mobile-backdrop" id="ht-mobile-backdrop"></div>
       </header>
     `;
 
@@ -312,8 +343,52 @@
 
     const mBtn = document.getElementById("ht-mobile-btn");
     const mDrawer = document.getElementById("ht-mobile-drawer");
+    const mBackdrop = document.getElementById("ht-mobile-backdrop");
+    const iconMenu = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>`;
+    const iconClose = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>`;
+    function setMobileOpen(open) {
+      if (!mBtn || !mDrawer) return;
+      mDrawer.classList.toggle("open", open);
+      mDrawer.setAttribute("aria-hidden", String(!open));
+      mBtn.setAttribute("aria-expanded", String(open));
+      mBtn.setAttribute("aria-label", open ? "Đóng menu" : "Mở menu");
+      mBtn.innerHTML = open ? iconClose : iconMenu;
+      document.body.classList.toggle("m-menu-open", open);
+      if (mBackdrop) mBackdrop.classList.toggle("open", open);
+    }
     if (mBtn && mDrawer) {
-      mBtn.addEventListener("click", () => mDrawer.classList.toggle("open"));
+      mBtn.setAttribute("aria-expanded", "false");
+      mBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const willOpen = !mDrawer.classList.contains("open");
+        setMobileOpen(willOpen);
+      });
+      if (mBackdrop) {
+        mBackdrop.addEventListener("click", () => setMobileOpen(false));
+      }
+      mDrawer.addEventListener("click", (e) => {
+        const toggleBtn = e.target.closest(".m-acc-toggle");
+        if (!toggleBtn) return;
+        e.preventDefault();
+        const key = toggleBtn.getAttribute("data-m-acc");
+        const acc = toggleBtn.closest(".m-acc");
+        const panel = mDrawer.querySelector(`[data-m-panel="${key}"]`);
+        const isOpen = acc && acc.classList.contains("open");
+        mDrawer.querySelectorAll(".m-acc.open").forEach((el) => {
+          el.classList.remove("open");
+          const tb = el.querySelector(".m-acc-toggle");
+          if (tb) tb.setAttribute("aria-expanded", "false");
+        });
+        if (!isOpen && acc && panel) {
+          acc.classList.add("open");
+          toggleBtn.setAttribute("aria-expanded", "true");
+        }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && mDrawer.classList.contains("open")) {
+          setMobileOpen(false);
+        }
+      });
     }
 
     const cartWrap = document.getElementById("ht-cart-wrap");

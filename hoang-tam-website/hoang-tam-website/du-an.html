@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dự án tiêu biểu – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="projects">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Dự án tiêu biểu</small>
+        <h1>Dự án tiêu biểu</h1>
+        <p>Một số đơn hàng Hoàng Tâm đã thực hiện cho ngân hàng, công đoàn, cơ quan và doanh nghiệp</p>
+      </div>
+    </div>
+
+    <section class="tight" style="border-bottom:1px solid var(--border)">
+      <div class="w">
+        <div class="st st-4">
+          <div><b>13 năm</b><span>Kinh nghiệm sản xuất</span></div>
+          <div><b>319 gói</b><span>Tham gia thầu, 6/2020 – 9/2025</span></div>
+          <div><b>186 gói</b><span>Trúng thầu, tỷ lệ 58%</span></div>
+          <div><b>17 nhóm</b><span>Quà tặng doanh nghiệp</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <div class="ch" id="proj-filters">
+          <button type="button" class="on" data-filter="all">Tất cả</button>
+          <button type="button" data-filter="ao-mua-du">Áo mưa + dù</button>
+          <button type="button" data-filter="giay-in-nhiet">Giấy in nhiệt</button>
+          <button type="button" data-filter="hop-qua-tet">Hộp quà Tết</button>
+          <button type="button" data-filter="banh-trung-thu">Bánh Trung Thu</button>
+        </div>
+        <div class="g3" id="proj-grid"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <div class="cta">
+          <div>
+            <h2>Muốn xem hồ sơ năng lực đầy đủ?</h2>
+            <p>Tải hồ sơ năng lực hoặc gửi yêu cầu để Hoàng Tâm tư vấn cho đơn vị của bạn.</p>
+          </div>
+          <a class="btn w-btn" href="bao-gia.html">Yêu cầu hồ sơ năng lực</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+      const filtersEl = document.getElementById("proj-filters");
+      const gridEl = document.getElementById("proj-grid");
+      let active = "all";
+
+      function render() {
+        const list = active === "all" ? D.projects : D.projects.filter((p) => p.filter === active);
+        gridEl.innerHTML = list
+          .map(
+            (pr) => `
+            <div class="nw">
+              <div class="nw-img"><img src="${pr.image}" alt="${HT.escapeHtml(pr.shortClient || pr.client)}" loading="lazy"></div>
+              <small>${HT.escapeHtml(pr.category)}</small>
+              <h3>${HT.escapeHtml(pr.shortClient || pr.client)}</h3>
+              <div class="proj-meta">
+                <span>Số lượng: <b>${HT.escapeHtml(pr.quantity)}</b></span>
+                <span>Thực hiện: <b>${HT.escapeHtml(pr.duration)}</b></span>
+              </div>
+            </div>`
+          )
+          .join("");
+      }
+
+      filtersEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-filter]");
+        if (!btn) return;
+        active = btn.getAttribute("data-filter");
+        filtersEl.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === btn));
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

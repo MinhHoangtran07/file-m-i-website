@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="products">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb" id="dt-breadcrumb"><a href="index.html">Trang chủ</a> / <a href="san-pham.html">Sản phẩm</a></small>
+        <h1>Chi tiết sản phẩm</h1>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <div class="dt" id="dt-content"></div>
+
+        <div class="order-info-box">
+          <h3>Thông tin đặt hàng</h3>
+          <div class="order-info-grid">
+            <div class="order-info-item">
+              <strong>Số lượng tối thiểu</strong>
+              <span>Linh hoạt theo nhóm sản phẩm &amp; yêu cầu in logo</span>
+            </div>
+            <div class="order-info-item">
+              <strong>Thời gian sản xuất</strong>
+              <span>Tùy sản phẩm và số lượng. Nhiều đơn hoàn thành trong 5 đến 30 ngày.</span>
+            </div>
+            <div class="order-info-item">
+              <strong>Giao hàng</strong>
+              <span>Giao hàng toàn quốc</span>
+            </div>
+            <div class="order-info-item">
+              <strong>In logo</strong>
+              <span>Theo nhận diện thương hiệu của doanh nghiệp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <div class="g2">
+          <div>
+            <h2>Gửi yêu cầu báo giá</h2>
+            <p class="sub">Để lại thông tin, Hoàng Tâm sẽ liên hệ tư vấn mẫu và báo giá.</p>
+            <div class="side-card">
+              <h3>Hỗ trợ tư vấn nhanh</h3>
+              <a class="hotline-big" href="tel:0908600677">0908 600 677</a>
+              <p style="font-size:13.5px;color:var(--muted)">Giờ làm việc: 8h – 17h, thứ Hai đến thứ Bảy. Hỗ trợ lên mockup logo miễn phí trước khi sản xuất.</p>
+            </div>
+          </div>
+          <form class="fm" id="detail-quote-form" novalidate>
+            <div class="form-alert"></div>
+            <label>Họ và tên <span class="req">*</span>
+              <input name="ten" type="text" placeholder="Nguyễn Văn A" data-required data-msg="Vui lòng nhập họ và tên">
+              <em class="er"></em>
+            </label>
+            <label>Số điện thoại <span class="req">*</span>
+              <input name="sdt" type="tel" placeholder="09xx xxx xxx" data-required data-msg="Vui lòng nhập số điện thoại">
+              <em class="er"></em>
+            </label>
+            <label>Số lượng dự kiến
+              <input name="sl" type="text" placeholder="Ví dụ: 200 bộ">
+              <em class="er"></em>
+            </label>
+            <label>Ghi chú
+              <textarea rows="4" name="gc" id="detail-note" placeholder="Yêu cầu quy cách, in logo hoặc thời gian cần hàng..."></textarea>
+              <em class="er"></em>
+            </label>
+            <button class="btn" type="submit">Gửi yêu cầu</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <h2>Sản phẩm cùng nhóm</h2>
+        <p class="sub">Các sản phẩm tương tự để bạn tham khảo</p>
+        <div class="g4" id="dt-related"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+
+      const id = HT.getParam("id");
+      const product = D.products.find((p) => p.id === id) || D.products[0];
+
+      document.title = product.title + " – Hoàng Tâm";
+      document.getElementById("dt-breadcrumb").innerHTML =
+        `<a href="index.html">Trang chủ</a> / <a href="san-pham.html">Sản phẩm</a> / <a href="san-pham.html?nhom=${HT.slugify(product.group)}">${HT.escapeHtml(product.group)}</a>`;
+
+      const gallery = (product.gallery && product.gallery.length ? product.gallery : [product.image]).filter(Boolean);
+      const checksHtml = (product.checks || [])
+        .map((c) => `<li><span>✓</span>${HT.escapeHtml(c)}</li>`)
+        .join("");
+      const specsHtml = (product.specs || [])
+        .map((s) => `<tr><td>${HT.escapeHtml(s.k)}</td><td>${HT.escapeHtml(s.v)}</td></tr>`)
+        .join("");
+
+      const thumbsHtml =
+        gallery.length > 1
+          ? `<div class="dt-thumbs" id="dt-thumbs">
+              ${gallery
+                .map(
+                  (img, i) => `
+                  <button type="button" class="dt-thumb ${i === 0 ? "on" : ""}" data-img="${HT.escapeHtml(img)}">
+                    <img src="${HT.escapeHtml(img)}" alt="${HT.escapeHtml(product.title)} - ảnh ${i + 1}">
+                  </button>`
+                )
+                .join("")}
+            </div>`
+          : "";
+
+      document.getElementById("dt-content").innerHTML = `
+        <div>
+          <div class="dt-main-img">
+            <img id="dt-main-photo" src="${HT.escapeHtml(gallery[0])}" alt="${HT.escapeHtml(product.title)}">
+          </div>
+          ${thumbsHtml}
+        </div>
+        <div>
+          <small class="tag">${HT.escapeHtml(product.category)}</small>
+          <h2>${HT.escapeHtml(product.title)}</h2>
+          <p class="pr">${HT.escapeHtml(product.price || "Giá: Liên hệ")}</p>
+          <p class="sub" style="margin-bottom:14px">${HT.escapeHtml(product.desc || product.meta || "")}</p>
+          <ul class="ck">${checksHtml}</ul>
+          <div class="sp">
+            <table class="tb"><tbody>${specsHtml}</tbody></table>
+          </div>
+          <div class="bt">
+            <a class="btn" href="tel:0908600677">Gọi 0908 600 677</a>
+            <button type="button" class="btn o" id="dt-add-basket">Thêm vào báo giá</button>
+          </div>
+        </div>
+      `;
+
+      const thumbsWrap = document.getElementById("dt-thumbs");
+      const mainImg = document.getElementById("dt-main-photo");
+      if (thumbsWrap && mainImg) {
+        thumbsWrap.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-img]");
+          if (!btn) return;
+          mainImg.src = btn.getAttribute("data-img");
+          thumbsWrap.querySelectorAll(".dt-thumb").forEach((el) => el.classList.remove("on"));
+          btn.classList.add("on");
+        });
+      }
+
+      document.getElementById("dt-add-basket").addEventListener("click", () => {
+        HT.addToQuote(product);
+      });
+
+      document.getElementById("detail-note").placeholder =
+        'Quan tâm sản phẩm "' + product.title + '" – nhập số lượng, yêu cầu in logo...';
+
+      // Related products in same group
+      let related = D.products.filter((p) => p.id !== product.id && p.group === product.group);
+      if (related.length < 4) {
+        const extra = D.products.filter((p) => p.id !== product.id && p.group !== product.group);
+        related = related.concat(extra);
+      }
+      document.getElementById("dt-related").innerHTML = related
+        .slice(0, 4)
+        .map((p) => HT.renderProductCard(p, { showQuoteBtn: true }))
+        .join("");
+
+      HT.bindForm("#detail-quote-form", {
+        successMessage: 'Đã gửi yêu cầu báo giá cho sản phẩm "' + product.title + '". Hoàng Tâm sẽ liên hệ lại sớm nhất!'
+      });
+    })();
+  </script>
+</body>
+</html>

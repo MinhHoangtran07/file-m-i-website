@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính sách – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb" id="pol-breadcrumb"><a href="index.html">Trang chủ</a> / Chính sách</small>
+        <h1 id="pol-title">Chính sách</h1>
+        <p>Quy định và chính sách của Hoàng Tâm</p>
+      </div>
+    </div>
+
+    <section class="alt">
+      <div class="w" id="pol-content"></div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+      const slug = HT.getParam("loai");
+      const contentEl = document.getElementById("pol-content");
+      const titleEl = document.getElementById("pol-title");
+      const bcEl = document.getElementById("pol-breadcrumb");
+
+      if (!slug) {
+        contentEl.innerHTML = `
+          <div class="g3">
+            ${D.policies
+              .map(
+                (p) => `
+                <a class="nw" href="chinh-sach.html?loai=${encodeURIComponent(p.slug)}">
+                  <small>Chính sách</small>
+                  <h3>${HT.escapeHtml(p.title)}</h3>
+                  <span style="font-size:13.5px;color:var(--green);font-weight:500;margin-top:auto">Xem chi tiết →</span>
+                </a>`
+              )
+              .join("")}
+          </div>
+        `;
+        return;
+      }
+
+      const current = D.policies.find((p) => p.slug === slug) || D.policies[0];
+      titleEl.textContent = current.title;
+      document.title = current.title + " – Hoàng Tâm";
+      bcEl.innerHTML = `<a href="index.html">Trang chủ</a> / <a href="chinh-sach.html">Chính sách</a> / ${HT.escapeHtml(current.title)}`;
+
+      contentEl.innerHTML = `
+        <div class="policy-layout">
+          <nav class="policy-nav" aria-label="Danh sách chính sách">
+            ${D.policies
+              .map(
+                (p) =>
+                  `<a href="chinh-sach.html?loai=${encodeURIComponent(p.slug)}" class="${p.slug === current.slug ? "on" : ""}">${HT.escapeHtml(p.title)}</a>`
+              )
+              .join("")}
+          </nav>
+          <article class="policy-body">
+            <h2>${HT.escapeHtml(current.title)}</h2>
+            <p style="font-size:13px;color:var(--muted);margin-bottom:10px">Cập nhật lần cuối: ${HT.escapeHtml(current.updated)}</p>
+            ${current.sections
+              .map(
+                (s) => `
+                <div class="policy-section">
+                  <h3>${HT.escapeHtml(s.h)}</h3>
+                  <p>${HT.escapeHtml(s.p)}</p>
+                </div>`
+              )
+              .join("")}
+            <div class="article-callout" style="margin-top:24px">
+              Mọi thắc mắc xin liên hệ hotline <b><a href="tel:0908600677" style="color:var(--green)">0908 600 677</a></b> hoặc email <b><a href="mailto:cskh@hoangtam.com.vn" style="color:var(--green)">cskh@hoangtam.com.vn</a></b>.
+            </div>
+          </article>
+        </div>
+      `;
+    })();
+  </script>
+</body>
+</html>

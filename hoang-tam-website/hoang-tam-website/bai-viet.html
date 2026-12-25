@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài viết – Tin tức Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="news">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb" id="art-breadcrumb"><a href="index.html">Trang chủ</a> / <a href="tin-tuc.html">Tin tức</a></small>
+        <h1>Tin tức</h1>
+        <p>Gợi ý quà tặng, xu hướng và kiến thức giấy in nhiệt</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <div class="article-layout">
+          <article class="article-body" id="art-body"></article>
+          <aside>
+            <div class="side-card">
+              <h3>Bài viết liên quan</h3>
+              <div id="art-related"></div>
+            </div>
+            <div class="side-card" style="background:var(--bg-alt)">
+              <h3>Cần tư vấn quà tặng hoặc giấy in bill?</h3>
+              <p style="font-size:14px;color:var(--muted);margin-bottom:12px">Gửi thông tin sản phẩm và số lượng, Hoàng Tâm báo giá nhanh.</p>
+              <a class="btn" href="tel:0908600677" style="width:100%">Gọi 0908 600 677</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+      const slug = HT.getParam("slug");
+      const article = D.news.find((n) => n.slug === slug) || D.news[1];
+
+      document.title = article.title + " – Hoàng Tâm";
+      document.getElementById("art-breadcrumb").innerHTML =
+        `<a href="index.html">Trang chủ</a> / <a href="tin-tuc.html">Tin tức</a> / ${HT.escapeHtml(article.category)}`;
+
+      const sectionsHtml = (article.sections || [])
+        .map((s) => {
+          const ps = (s.paragraphs || []).map((p) => `<p>${HT.escapeHtml(p)}</p>`).join("");
+          const callout = s.callout
+            ? `<div class="article-callout"><strong>${HT.escapeHtml(s.callout.title)}</strong><p style="margin:4px 0 0">${HT.escapeHtml(s.callout.text)}</p></div>`
+            : "";
+          return `<h2>${HT.escapeHtml(s.heading)}</h2>${ps}${callout}`;
+        })
+        .join("");
+
+      document.getElementById("art-body").innerHTML = `
+        <span class="tag">Tin tức · ${HT.escapeHtml(article.category)}</span>
+        <h1 style="font-size:28px;margin-bottom:8px">${HT.escapeHtml(article.title)}</h1>
+        <p style="font-size:13.5px;color:var(--muted);margin-bottom:18px">Hoàng Tâm · ${HT.escapeHtml(article.date)}</p>
+        <div class="pic" style="margin-bottom:20px">
+          <img src="${article.image}" alt="${HT.escapeHtml(article.title)}">
+        </div>
+        ${sectionsHtml}
+        <div class="bt" style="margin-top:26px">
+          <a class="btn" href="giay-nhiet-hatami.html">Xem giấy in bill HATAMI</a>
+          <a class="btn o" href="bao-gia.html">Nhận báo giá</a>
+        </div>
+      `;
+
+      const related = D.news.filter((n) => n.slug !== article.slug).slice(0, 4);
+      document.getElementById("art-related").innerHTML = related
+        .map(
+          (n) => `
+          <a href="bai-viet.html?slug=${encodeURIComponent(n.slug)}" style="display:block;padding:10px 0;border-bottom:1px solid var(--bg-alt);font-size:14px;font-weight:500">
+            ${HT.escapeHtml(n.title)}
+          </a>`
+        )
+        .join("");
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tin tức – Công ty TNHH SX TM DV Hoàng Tâm</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-nav="news">
+  <div id="ht-header"></div>
+
+  <main>
+    <div class="ph2">
+      <div class="w">
+        <small class="breadcrumb"><a href="index.html">Trang chủ</a> / Tin tức</small>
+        <h1>Tin tức</h1>
+        <p>Gợi ý quà tặng, xu hướng và kiến thức giấy in nhiệt dành cho doanh nghiệp</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="w">
+        <div class="ch" id="news-filters">
+          <button type="button" class="on" data-cat="all">Tất cả</button>
+          <button type="button" data-cat="Quà tặng">Quà tặng</button>
+          <button type="button" data-cat="Quà Tết">Quà Tết</button>
+          <button type="button" data-cat="Trung Thu">Trung Thu</button>
+          <button type="button" data-cat="Giấy in nhiệt">Giấy in nhiệt</button>
+        </div>
+
+        <div class="g3" id="news-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ht-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D = window.HT_DATA;
+      const HT = window.HT;
+      const filtersEl = document.getElementById("news-filters");
+      const gridEl = document.getElementById("news-grid");
+      let activeCat = "all";
+
+      function render() {
+        const list = activeCat === "all" ? D.news : D.news.filter((n) => n.category === activeCat);
+        gridEl.innerHTML = list
+          .map(
+            (n) => `
+            <a class="nw" href="bai-viet.html?slug=${encodeURIComponent(n.slug)}">
+              <div class="nw-img"><img src="${n.image}" alt="${HT.escapeHtml(n.title)}" loading="lazy"></div>
+              <small>${HT.escapeHtml(n.category)} · ${HT.escapeHtml(n.date)}</small>
+              <h3>${HT.escapeHtml(n.title)}</h3>
+              <p class="pg">${HT.escapeHtml(n.excerpt)}</p>
+            </a>`
+          )
+          .join("");
+      }
+
+      filtersEl.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-cat]");
+        if (!btn) return;
+        activeCat = btn.getAttribute("data-cat");
+        filtersEl.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === btn));
+        render();
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

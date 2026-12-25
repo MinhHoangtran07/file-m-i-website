@@ -124,185 +124,347 @@ window.HT_DATA = {
   products: [
     /* --- Hộp quà Tết & Giỏ quà Tết --- */
     {
-      id: "set-qua-tet-cat-duong-van-phuc-2027",
+      id: "hop-qua-tet-htht-01",
       group: "Hộp giỏ quà Tết",
       category: "Hộp quà Tết",
-      title: "Set Quà Tết Doanh Nghiệp 2027 Cát Dương Vạn Phúc",
-      meta: "In logo · đóng gói theo ngân sách",
+      title: "Hộp quà Tết cao cấp HTHT-01",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
       price: "Giá: Liên hệ",
-      image: "assets/images/asset_0b4e5a93935a.webp",
-      objectPosition: "50% 16%",
-      featured: true,
-      desc: "Hộp quà Tết in logo, thiết kế theo chủ đề năm mới 2027.",
-      checks: [
-        "Hộp quà Tết cao cấp",
-        "Thiết kế theo chủ đề năm mới",
-        "Đóng gói theo ngân sách",
-        "In logo thương hiệu"
-      ],
+      image: "assets/images/hop-qua-tet-01.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
       specs: [
+        { k: "Mã sản phẩm", v: "HTHT-01" },
         { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-        { k: "Số lượng", v: "Theo yêu cầu" },
-        { k: "Dịp", v: "Tết Nguyên đán 2027" },
         { k: "Giá", v: "Liên hệ báo giá" }
       ],
-      gallery: [
-        "assets/images/asset_c9873c186164.webp",
-        "assets/images/asset_7a5ce0d88e76.png",
-        "assets/images/asset_f73f8b5a295d.png",
-        "assets/images/asset_97643c3fa405.png",
-        "assets/images/asset_b084b4f65966.png"
-      ]
+      gallery: ["assets/images/hop-qua-tet-01.png"]
     },
     {
-      id: "hop-qua-tet-song-duong-phu-quy-2027",
+      id: "hop-qua-tet-htht-02",
       group: "Hộp giỏ quà Tết",
       category: "Hộp quà Tết",
-      title: "Hộp Quà Tết Song Dương Phú Quý 2027",
-      meta: "In logo · đóng gói theo ngân sách",
+      title: "Hộp quà Tết cao cấp HTHT-02",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
       price: "Giá: Liên hệ",
-      image: "assets/images/asset_8957a906ac26.webp",
-      objectPosition: "50% 16%",
-      featured: true,
-      desc: "Hộp quà Tết in logo, thiết kế theo chủ đề năm mới 2027.",
-      checks: [
-        "Hộp quà Tết cao cấp",
-        "Thiết kế theo chủ đề năm mới",
-        "Đóng gói theo ngân sách",
-        "In logo thương hiệu"
-      ],
+      image: "assets/images/hop-qua-tet-02.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
       specs: [
+        { k: "Mã sản phẩm", v: "HTHT-02" },
         { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-        { k: "Số lượng", v: "Theo yêu cầu" },
-        { k: "Dịp", v: "Tết Nguyên đán 2027" },
         { k: "Giá", v: "Liên hệ báo giá" }
       ],
-      gallery: [
-        "assets/images/asset_6ff8c6788c8b.webp",
-        "assets/images/asset_2ec196567989.webp",
-        "assets/images/asset_8abcae3509de.jpg",
-        "assets/images/asset_144aa630324e.jpg",
-        "assets/images/asset_e8a9ee26230a.jpg"
-      ]
+      gallery: ["assets/images/hop-qua-tet-02.png"]
     },
     {
-      id: "hop-qua-tet-viet-2027-shn-135-97",
+      id: "hop-qua-tet-htht-03",
       group: "Hộp giỏ quà Tết",
       category: "Hộp quà Tết",
-      title: "Hộp Quà Tết Việt 2027 SHN 135.97",
-      meta: "In logo · đóng gói theo ngân sách",
+      title: "Hộp quà Tết cao cấp HTHT-03",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
       price: "Giá: Liên hệ",
-      image: "assets/images/asset_bca47b66a079.webp",
-      objectPosition: "50% 8%",
-      featured: false,
-      desc: "Hộp quà Tết in logo, thiết kế sang trọng phù hợp tri ân đối tác và nhân viên dịp Tết 2027.",
-      checks: [
-        "Hộp quà Tết cao cấp",
-        "Thiết kế theo chủ đề năm mới",
-        "Đóng gói theo ngân sách",
-        "In logo thương hiệu"
-      ],
+      image: "assets/images/hop-qua-tet-03.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
       specs: [
+        { k: "Mã sản phẩm", v: "HTHT-03" },
         { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-        { k: "Số lượng", v: "Theo yêu cầu" },
-        { k: "Dịp", v: "Tết Nguyên đán 2027" },
         { k: "Giá", v: "Liên hệ báo giá" }
       ],
-      gallery: [
-        "assets/images/asset_f9cc3eaed061.webp",
-        "assets/images/asset_22abd2a25fc1.png",
-        "assets/images/asset_e2a67aa75275.png",
-        "assets/images/asset_6b0c6a218730.png",
-        "assets/images/asset_fd6a3d268d01.png"
-      ]
+      gallery: ["assets/images/hop-qua-tet-03.png"]
     },
     {
-      id: "qua-tet-khong-tuoc-vinh-hoa-2027",
+      id: "hop-qua-tet-htht-04",
       group: "Hộp giỏ quà Tết",
       category: "Hộp quà Tết",
-      title: "Quà Tết Doanh Nghiệp Khổng Tước Vinh Hoa 2027",
-      meta: "In logo · đóng gói theo ngân sách",
+      title: "Hộp quà Tết cao cấp HTHT-04",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
       price: "Giá: Liên hệ",
-      image: "assets/images/asset_b07ee0f3dfc8.webp",
-      objectPosition: "50% 24%",
-      featured: false,
-      desc: "Hộp quà Tết in logo, thiết kế Khổng Tước Vinh Hoa sang trọng cho doanh nghiệp năm mới 2027.",
-      checks: [
-        "Hộp quà Tết cao cấp",
-        "Thiết kế theo chủ đề năm mới",
-        "Đóng gói theo ngân sách",
-        "In logo thương hiệu"
-      ],
+      image: "assets/images/hop-qua-tet-04.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
       specs: [
+        { k: "Mã sản phẩm", v: "HTHT-04" },
         { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-        { k: "Số lượng", v: "Theo yêu cầu" },
-        { k: "Dịp", v: "Tết Nguyên đán 2027" },
         { k: "Giá", v: "Liên hệ báo giá" }
       ],
-      gallery: [
-        "assets/images/asset_1a15d3838e81.webp",
-        "assets/images/asset_720c2979e3ed.png",
-        "assets/images/asset_ae7ac457ac75.png",
-        "assets/images/asset_70d6dbefb2fd.png",
-        "assets/images/asset_120efb3f026a.png"
-      ]
+      gallery: ["assets/images/hop-qua-tet-04.png"]
     },
     {
-      id: "hop-qua-tet-song-hac-phu-quy-2027",
+      id: "hop-qua-tet-htht-05",
       group: "Hộp giỏ quà Tết",
       category: "Hộp quà Tết",
-      title: "Hộp Quà Tết Song Hạc Phú Quý 2027",
-      meta: "In logo · đóng gói theo ngân sách",
+      title: "Hộp quà Tết cao cấp HTHT-05",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
       price: "Giá: Liên hệ",
-      image: "assets/images/asset_04f4a782f486.webp",
-      objectPosition: "50% 22%",
-      featured: true,
-      desc: "Hộp quà Tết Song Hạc Phú Quý 2027 in logo thương hiệu, đóng gói tinh tế theo ngân sách doanh nghiệp.",
-      checks: [
-        "Hộp quà Tết cao cấp",
-        "Thiết kế theo chủ đề năm mới",
-        "Đóng gói theo ngân sách",
-        "In logo thương hiệu"
-      ],
+      image: "assets/images/hop-qua-tet-05.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
       specs: [
+        { k: "Mã sản phẩm", v: "HTHT-05" },
         { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-        { k: "Số lượng", v: "Theo yêu cầu" },
-        { k: "Dịp", v: "Tết Nguyên đán 2027" },
         { k: "Giá", v: "Liên hệ báo giá" }
       ],
-      gallery: [
-        "assets/images/asset_04f4a782f486.webp",
-        "assets/images/asset_78e586430e4e.jpg",
-        "assets/images/asset_a16099d39574.png",
-        "assets/images/asset_d84500eaad3f.png"
-      ]
+      gallery: ["assets/images/hop-qua-tet-05.png"]
     },
     {
-      id: "gio-qua-tet-htag-01",
+      id: "hop-qua-tet-htht-06",
+      group: "Hộp giỏ quà Tết",
+      category: "Hộp quà Tết",
+      title: "Hộp quà Tết cao cấp HTHT-06",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/hop-qua-tet-06.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTHT-06" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/hop-qua-tet-06.png"]
+    },
+    {
+      id: "hop-qua-tet-htht-07",
+      group: "Hộp giỏ quà Tết",
+      category: "Hộp quà Tết",
+      title: "Hộp quà Tết cao cấp HTHT-07",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/hop-qua-tet-07.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTHT-07" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/hop-qua-tet-07.png"]
+    },
+    {
+      id: "hop-qua-tet-htht-08",
+      group: "Hộp giỏ quà Tết",
+      category: "Hộp quà Tết",
+      title: "Hộp quà Tết cao cấp HTHT-08",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/hop-qua-tet-08.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTHT-08" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/hop-qua-tet-08.png"]
+    },
+    {
+      id: "hop-qua-tet-htht-09",
+      group: "Hộp giỏ quà Tết",
+      category: "Hộp quà Tết",
+      title: "Hộp quà Tết cao cấp HTHT-09",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/hop-qua-tet-09.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTHT-09" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/hop-qua-tet-09.png"]
+    },
+    {
+      id: "hop-qua-tet-htht-10",
+      group: "Hộp giỏ quà Tết",
+      category: "Hộp quà Tết",
+      title: "Hộp quà Tết cao cấp HTHT-10",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/hop-qua-tet-10.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTHT-10" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/hop-qua-tet-10.png"]
+    },
+    {
+      id: "hop-qua-tet-htht-11",
+      group: "Hộp giỏ quà Tết",
+      category: "Hộp quà Tết",
+      title: "Hộp quà Tết cao cấp HTHT-11",
+      meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/hop-qua-tet-11.png",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
+      checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTHT-11" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/hop-qua-tet-11.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-01",
       group: "Hộp giỏ quà Tết",
       category: "Giỏ quà Tết",
-      title: "Giỏ quà HTAG-01",
-      meta: "Đóng gói theo ngân sách · in thiệp & ruy băng logo",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-01",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
       price: "Giá: Liên hệ",
-      image: "assets/images/asset_3806a8fa517f.jpg",
+      image: "assets/images/gio-qua-tet-01.png",
       objectPosition: "50% 50%",
-      featured: false,
-      desc: "Giỏ quà Tết doanh nghiệp phối hợp bánh kẹo, trà, rượu vang và hạt dinh dưỡng, gói theo ngân sách.",
-      checks: [
-        "Đa dạng mức ngân sách",
-        "Hàng chính hãng, hạn sử dụng mới",
-        "Đính kèm thiệp & logo doanh nghiệp",
-        "Giao hàng tận nơi toàn quốc"
-      ],
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
       specs: [
+        { k: "Mã sản phẩm", v: "HTGT-01" },
         { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-        { k: "Số lượng", v: "Theo yêu cầu" },
         { k: "Giá", v: "Liên hệ báo giá" }
       ],
-      gallery: ["assets/images/asset_3806a8fa517f.jpg"]
+      gallery: ["assets/images/gio-qua-tet-01.png"]
     },
-
-    /* --- Áo mưa vải dù / nhựa --- */
+    {
+      id: "gio-qua-tet-htgt-02",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-02",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-02.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-02" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-02.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-03",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-03",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-03.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-03" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-03.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-04",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-04",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-04.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-04" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-04.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-05",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-05",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-05.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-05" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-05.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-06",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-06",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-06.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-06" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-06.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-07",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-07",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-07.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-07" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-07.png"]
+    },
+    {
+      id: "gio-qua-tet-htgt-08",
+      group: "Hộp giỏ quà Tết",
+      category: "Giỏ quà Tết",
+      title: "Giỏ quà Tết doanh nghiệp HTGT-08",
+      meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
+      price: "Giá: Liên hệ",
+      image: "assets/images/gio-qua-tet-08.png",
+      objectPosition: "50% 50%",
+      desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
+      checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTGT-08" },
+        { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/gio-qua-tet-08.png"]
+    },
     {
       id: "ao-mua-vai-du-vietcombank",
       group: "Quà tặng doanh nghiệp",
@@ -460,8 +622,6 @@ window.HT_DATA = {
         "assets/images/asset_33655e601f95.png"
       ]
     },
-
-    /* --- Quà tặng Trung Thu --- */
     {
       id: "banh-trung-thu-hop-2-banh-ht2-01",
       group: "Quà tặng Trung Thu",
@@ -674,8 +834,6 @@ window.HT_DATA = {
       ],
       gallery: ["assets/images/asset_06a4c4223e33.jpg"]
     },
-
-    /* --- Giấy in nhiệt HATAMI --- */
     {
       id: "giay-in-bill-hatami-k80",
       group: "Giấy in nhiệt HATAMI",
@@ -740,8 +898,6 @@ window.HT_DATA = {
         "assets/images/asset_1111f972aa0a.png"
       ]
     },
-
-    /* --- Các danh mục Quà tặng doanh nghiệp khác --- */
     {
       id: "do-gom-su-htag-01",
       group: "Quà tặng doanh nghiệp",
@@ -2049,8 +2205,6 @@ window.HT_DATA = {
       ],
       gallery: ["assets/images/asset_517b413840df.png"]
     },
-
-    /* --- In ấn gia công --- */
     {
       id: "in-an-namecard-htag-01",
       group: "In ấn gia công",
@@ -2255,7 +2409,7 @@ window.HT_DATA = {
       ],
       gallery: ["assets/images/asset_501f8b248bea.jpg"]
     },
-{
+    {
   id: "ao-mua-htam-01",
   group: "Quà tặng doanh nghiệp",
   category: "Áo mưa vải ( dù/nhựa)",
@@ -2273,7 +2427,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ao-mua-01.png"]
 },
-{
+    {
   id: "ao-mua-htam-02",
   group: "Quà tặng doanh nghiệp",
   category: "Áo mưa vải ( dù/nhựa)",
@@ -2291,7 +2445,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ao-mua-02.png"]
 },
-{
+    {
   id: "ao-mua-htam-03",
   group: "Quà tặng doanh nghiệp",
   category: "Áo mưa vải ( dù/nhựa)",
@@ -2309,7 +2463,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ao-mua-03.png"]
 },
-{
+    {
   id: "ao-mua-htam-04",
   group: "Quà tặng doanh nghiệp",
   category: "Áo mưa vải ( dù/nhựa)",
@@ -2327,7 +2481,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ao-mua-04.png"]
 },
-{
+    {
   id: "ao-mua-htam-05",
   group: "Quà tặng doanh nghiệp",
   category: "Áo mưa vải ( dù/nhựa)",
@@ -2345,7 +2499,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ao-mua-05.png"]
 },
-{
+    {
   id: "ao-mua-htam-06",
   group: "Quà tặng doanh nghiệp",
   category: "Áo mưa vải ( dù/nhựa)",
@@ -2363,7 +2517,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ao-mua-06.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-01",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2381,7 +2535,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-01.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-02",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2399,7 +2553,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-02.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-03",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2417,7 +2571,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-03.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-04",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2435,7 +2589,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-04.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-05",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2453,7 +2607,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-05.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-06",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2471,7 +2625,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-06.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-07",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2489,7 +2643,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-07.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-08",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2507,7 +2661,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-08.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-09",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2525,7 +2679,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-09.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-10",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2543,7 +2697,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-10.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-11",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2561,7 +2715,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-11.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-12",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2579,7 +2733,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-12.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-13",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2597,7 +2751,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-13.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-14",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2615,7 +2769,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-14.png"]
 },
-{
+    {
   id: "binh-giu-nhiet-htbn-15",
   group: "Quà tặng doanh nghiệp",
   category: "Bình ly giữ nhiệt",
@@ -2633,7 +2787,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/binh-giu-nhiet-15.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-01",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2651,7 +2805,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-01.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-02",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2669,7 +2823,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-02.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-03",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2687,7 +2841,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-03.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-04",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2705,7 +2859,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-04.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-05",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2723,7 +2877,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-05.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-06",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2741,7 +2895,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-06.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-07",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2759,7 +2913,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-07.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-08",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2777,7 +2931,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-08.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-09",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2795,7 +2949,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-09.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-10",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2813,7 +2967,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-10.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-11",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2831,7 +2985,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-11.png"]
 },
-{
+    {
   id: "bieu-trung-htbt-12",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng biểu trưng",
@@ -2849,7 +3003,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/bieu-trung-12.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-01",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2867,7 +3021,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-01.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-02",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2885,7 +3039,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-02.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-03",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2903,7 +3057,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-03.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-04",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2921,7 +3075,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-04.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-05",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2939,7 +3093,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-05.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-06",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2957,7 +3111,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-06.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-07",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2975,7 +3129,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-07.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-08",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -2993,7 +3147,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-08.png"]
 },
-{
+    {
   id: "du-cam-tay-htdu-09",
   group: "Quà tặng doanh nghiệp",
   category: "Dù cầm tay",
@@ -3011,7 +3165,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/du-cam-tay-09.png"]
 },
-{
+    {
   id: "giftset-htgf-01",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3029,7 +3183,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-01.png"]
 },
-{
+    {
   id: "giftset-htgf-02",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3047,7 +3201,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-02.png"]
 },
-{
+    {
   id: "giftset-htgf-03",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3065,7 +3219,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-03.png"]
 },
-{
+    {
   id: "giftset-htgf-04",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3083,7 +3237,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-04.png"]
 },
-{
+    {
   id: "giftset-htgf-05",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3101,7 +3255,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-05.png"]
 },
-{
+    {
   id: "giftset-htgf-06",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3119,7 +3273,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-06.png"]
 },
-{
+    {
   id: "giftset-htgf-07",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3137,7 +3291,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-07.png"]
 },
-{
+    {
   id: "giftset-htgf-08",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3155,7 +3309,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-08.png"]
 },
-{
+    {
   id: "giftset-htgf-09",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3173,7 +3327,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-09.png"]
 },
-{
+    {
   id: "giftset-htgf-10",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3191,7 +3345,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-10.png"]
 },
-{
+    {
   id: "giftset-htgf-11",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3209,7 +3363,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-11.png"]
 },
-{
+    {
   id: "giftset-htgf-12",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3227,7 +3381,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-12.jpg"]
 },
-{
+    {
   id: "giftset-htgf-13",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3245,7 +3399,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-13.jpg"]
 },
-{
+    {
   id: "giftset-htgf-14",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3263,7 +3417,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-14.jpg"]
 },
-{
+    {
   id: "giftset-htgf-15",
   group: "Quà tặng doanh nghiệp",
   category: "Bộ gift set",
@@ -3281,331 +3435,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/giftset-15.jpg"]
 },
-{
-  id: "gio-qua-tet-htgt-01",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-01",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-01.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-01" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-01.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-02",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-02",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-02.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-02" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-02.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-03",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-03",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-03.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-03" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-03.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-04",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-04",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-04.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-04" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-04.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-05",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-05",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-05.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-05" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-05.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-06",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-06",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-06.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-06" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-06.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-07",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-07",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-07.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-07" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-07.jpg"]
-},
-{
-  id: "gio-qua-tet-htgt-08",
-  group: "Hộp giỏ quà Tết",
-  category: "Giỏ quà Tết",
-  title: "Giỏ quà Tết doanh nghiệp HTGT-08",
-  meta: "Thiết kế sang trọng · đóng gói đẹp, giao đúng hẹn",
-  price: "Giá: Liên hệ",
-  image: "assets/images/gio-qua-tet-08.jpg",
-  objectPosition: "50% 50%",
-  desc: "Giỏ quà Tết doanh nghiệp được tuyển chọn và đóng gói chỉn chu, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Xuân.",
-  checks: ["Sản phẩm chọn lọc, nguồn gốc rõ ràng","Gói quà thẩm mỹ, kèm thiệp chúc Tết riêng","Chiết khấu tốt cho đơn hàng số lượng lớn"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTGT-08" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Giỏ quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/gio-qua-tet-08.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-01",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-01",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-01.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-01" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-01.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-02",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-02",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-02.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-02" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-02.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-03",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-03",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-03.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-03" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-03.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-04",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-04",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-04.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-04" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-04.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-05",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-05",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-05.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-05" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-05.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-06",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-06",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-06.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-06" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-06.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-07",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-07",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-07.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-07" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-07.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-08",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-08",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-08.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-08" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-08.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-09",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-09",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-09.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-09" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-09.jpg"]
-},
-{
-  id: "hop-qua-tet-htht-10",
-  group: "Hộp giỏ quà Tết",
-  category: "Hộp quà Tết",
-  title: "Hộp quà Tết cao cấp HTHT-10",
-  meta: "Hộp cứng thiết kế Tết · ép kim logo doanh nghiệp",
-  price: "Giá: Liên hệ",
-  image: "assets/images/hop-qua-tet-10.jpg",
-  objectPosition: "50% 50%",
-  desc: "Hộp quà Tết doanh nghiệp thiết kế trang trọng, kết cấu hộp cứng chắc chắn, nâng tầm giá trị món quà tri ân đầu năm.",
-  checks: ["Hộp cứng cao cấp, họa tiết Tết sang trọng","Hỗ trợ ép kim/in logo thương hiệu trên hộp","Linh hoạt phối thành phần theo ngân sách"],
-  specs: [
-    { k: "Mã sản phẩm", v: "HTHT-10" },
-    { k: "Danh mục", v: "Hộp giỏ quà Tết / Hộp quà Tết" },
-    { k: "Giá", v: "Liên hệ báo giá" }
-  ],
-  gallery: ["assets/images/hop-qua-tet-10.jpg"]
-},
-{
+    {
   id: "huy-hieu-hthh-01",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3623,7 +3453,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-01.jpg"]
 },
-{
+    {
   id: "huy-hieu-hthh-02",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3641,7 +3471,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-02.jpg"]
 },
-{
+    {
   id: "huy-hieu-hthh-03",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3659,7 +3489,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-03.jpg"]
 },
-{
+    {
   id: "huy-hieu-hthh-04",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3677,7 +3507,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-04.jpg"]
 },
-{
+    {
   id: "huy-hieu-hthh-05",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3695,7 +3525,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-05.jpg"]
 },
-{
+    {
   id: "huy-hieu-hthh-06",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3713,7 +3543,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-06.jpg"]
 },
-{
+    {
   id: "huy-hieu-hthh-07",
   group: "Quà tặng doanh nghiệp",
   category: "Cúp huy hiệu",
@@ -3731,7 +3561,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/huy-hieu-07.jpg"]
 },
-{
+    {
   id: "ma-vang-htmv-01",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3749,7 +3579,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-01.png"]
 },
-{
+    {
   id: "ma-vang-htmv-02",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3767,7 +3597,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-02.png"]
 },
-{
+    {
   id: "ma-vang-htmv-03",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3785,7 +3615,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-03.png"]
 },
-{
+    {
   id: "ma-vang-htmv-04",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3803,7 +3633,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-04.png"]
 },
-{
+    {
   id: "ma-vang-htmv-05",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3821,7 +3651,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-05.png"]
 },
-{
+    {
   id: "ma-vang-htmv-06",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3839,7 +3669,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-06.png"]
 },
-{
+    {
   id: "ma-vang-htmv-07",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng mạ vàng",
@@ -3857,7 +3687,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/ma-vang-07.jpg"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-01",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3875,7 +3705,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-01.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-02",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3893,7 +3723,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-02.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-03",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3911,7 +3741,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-03.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-04",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3929,7 +3759,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-04.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-05",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3947,7 +3777,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-05.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-06",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3965,7 +3795,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-06.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-07",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -3983,7 +3813,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-07.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-08",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -4001,7 +3831,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-08.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-09",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -4019,7 +3849,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-09.png"]
 },
-{
+    {
   id: "non-bao-hiem-htnb-10",
   group: "Quà tặng doanh nghiệp",
   category: "Nón bảo hiểm",
@@ -4037,7 +3867,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/non-bao-hiem-10.png"]
 },
-{
+    {
   id: "so-tay-htst-01",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4055,7 +3885,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-01.png"]
 },
-{
+    {
   id: "so-tay-htst-02",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4073,7 +3903,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-02.png"]
 },
-{
+    {
   id: "so-tay-htst-03",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4091,7 +3921,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-03.png"]
 },
-{
+    {
   id: "so-tay-htst-04",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4109,7 +3939,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-04.png"]
 },
-{
+    {
   id: "so-tay-htst-05",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4127,7 +3957,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-05.png"]
 },
-{
+    {
   id: "so-tay-htst-06",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4145,7 +3975,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-06.png"]
 },
-{
+    {
   id: "so-tay-htst-07",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4163,7 +3993,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-07.png"]
 },
-{
+    {
   id: "so-tay-htst-08",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4181,7 +4011,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-08.png"]
 },
-{
+    {
   id: "so-tay-htst-09",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4199,7 +4029,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-09.png"]
 },
-{
+    {
   id: "so-tay-htst-10",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4217,7 +4047,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-10.png"]
 },
-{
+    {
   id: "so-tay-htst-11",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4235,7 +4065,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-11.png"]
 },
-{
+    {
   id: "so-tay-htst-12",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4253,7 +4083,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-12.jpg"]
 },
-{
+    {
   id: "so-tay-htst-13",
   group: "Quà tặng doanh nghiệp",
   category: "Quà tặng sổ tay",
@@ -4271,7 +4101,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/so-tay-13.jpg"]
 },
-{
+    {
   id: "vali-htvl-01",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4289,7 +4119,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-01.png"]
 },
-{
+    {
   id: "vali-htvl-02",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4307,7 +4137,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-02.png"]
 },
-{
+    {
   id: "vali-htvl-03",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4325,7 +4155,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-03.png"]
 },
-{
+    {
   id: "vali-htvl-04",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4343,7 +4173,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-04.png"]
 },
-{
+    {
   id: "vali-htvl-05",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4361,7 +4191,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-05.png"]
 },
-{
+    {
   id: "vali-htvl-06",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4379,7 +4209,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-06.png"]
 },
-{
+    {
   id: "vali-htvl-07",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4397,7 +4227,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-07.png"]
 },
-{
+    {
   id: "vali-htvl-08",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4415,7 +4245,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-08.png"]
 },
-{
+    {
   id: "vali-htvl-09",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4433,7 +4263,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-09.png"]
 },
-{
+    {
   id: "vali-htvl-10",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4451,7 +4281,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-10.png"]
 },
-{
+    {
   id: "vali-htvl-11",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4469,7 +4299,7 @@ window.HT_DATA = {
   ],
   gallery: ["assets/images/vali-11.png"]
 },
-{
+    {
   id: "vali-htvl-12",
   group: "Quà tặng doanh nghiệp",
   category: "Vali – balo – túi xách",
@@ -4486,7 +4316,2761 @@ window.HT_DATA = {
     { k: "Giá", v: "Liên hệ báo giá" }
   ],
   gallery: ["assets/images/vali-12.png"]
-}
+},
+    {
+  id: "dich-vu-thiet-ke-htdv-01",
+  group: "Dịch vụ tư vấn thiết kế",
+  category: "Dịch vụ tư vấn thiết kế",
+  title: "Dịch vụ tư vấn & thiết kế quà tặng HTDV-01",
+  meta: "Tư vấn ý tưởng, lên mockup 3D · thiết kế nhận diện riêng",
+  price: "Giá: Liên hệ",
+  image: "assets/images/dich-vu-thiet-ke-01.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ tư vấn và thiết kế bao bì, bộ quà tặng doanh nghiệp, ấn phẩm nhận diện thương hiệu chuyên nghiệp theo ngân sách và sự kiện.",
+  checks: ["Tư vấn phương án quà tặng phù hợp mục tiêu & ngân sách","Thiết kế mockup trực quan trước khi sản xuất","Chỉnh sửa linh hoạt, đồng bộ bộ nhận diện thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTDV-01" },
+    { k: "Danh mục", v: "Dịch vụ tư vấn thiết kế / Dịch vụ tư vấn thiết kế" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/dich-vu-thiet-ke-01.png"]
+},
+    {
+  id: "dich-vu-thiet-ke-htdv-02",
+  group: "Dịch vụ tư vấn thiết kế",
+  category: "Dịch vụ tư vấn thiết kế",
+  title: "Dịch vụ tư vấn & thiết kế quà tặng HTDV-02",
+  meta: "Tư vấn ý tưởng, lên mockup 3D · thiết kế nhận diện riêng",
+  price: "Giá: Liên hệ",
+  image: "assets/images/dich-vu-thiet-ke-02.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ tư vấn và thiết kế bao bì, bộ quà tặng doanh nghiệp, ấn phẩm nhận diện thương hiệu chuyên nghiệp theo ngân sách và sự kiện.",
+  checks: ["Tư vấn phương án quà tặng phù hợp mục tiêu & ngân sách","Thiết kế mockup trực quan trước khi sản xuất","Chỉnh sửa linh hoạt, đồng bộ bộ nhận diện thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTDV-02" },
+    { k: "Danh mục", v: "Dịch vụ tư vấn thiết kế / Dịch vụ tư vấn thiết kế" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/dich-vu-thiet-ke-02.png"]
+},
+    {
+  id: "dich-vu-thiet-ke-htdv-03",
+  group: "Dịch vụ tư vấn thiết kế",
+  category: "Dịch vụ tư vấn thiết kế",
+  title: "Dịch vụ tư vấn & thiết kế quà tặng HTDV-03",
+  meta: "Tư vấn ý tưởng, lên mockup 3D · thiết kế nhận diện riêng",
+  price: "Giá: Liên hệ",
+  image: "assets/images/dich-vu-thiet-ke-03.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ tư vấn và thiết kế bao bì, bộ quà tặng doanh nghiệp, ấn phẩm nhận diện thương hiệu chuyên nghiệp theo ngân sách và sự kiện.",
+  checks: ["Tư vấn phương án quà tặng phù hợp mục tiêu & ngân sách","Thiết kế mockup trực quan trước khi sản xuất","Chỉnh sửa linh hoạt, đồng bộ bộ nhận diện thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTDV-03" },
+    { k: "Danh mục", v: "Dịch vụ tư vấn thiết kế / Dịch vụ tư vấn thiết kế" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/dich-vu-thiet-ke-03.png"]
+},
+    {
+  id: "dich-vu-thiet-ke-htdv-04",
+  group: "Dịch vụ tư vấn thiết kế",
+  category: "Dịch vụ tư vấn thiết kế",
+  title: "Dịch vụ tư vấn & thiết kế quà tặng HTDV-04",
+  meta: "Tư vấn ý tưởng, lên mockup 3D · thiết kế nhận diện riêng",
+  price: "Giá: Liên hệ",
+  image: "assets/images/dich-vu-thiet-ke-04.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ tư vấn và thiết kế bao bì, bộ quà tặng doanh nghiệp, ấn phẩm nhận diện thương hiệu chuyên nghiệp theo ngân sách và sự kiện.",
+  checks: ["Tư vấn phương án quà tặng phù hợp mục tiêu & ngân sách","Thiết kế mockup trực quan trước khi sản xuất","Chỉnh sửa linh hoạt, đồng bộ bộ nhận diện thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTDV-04" },
+    { k: "Danh mục", v: "Dịch vụ tư vấn thiết kế / Dịch vụ tư vấn thiết kế" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/dich-vu-thiet-ke-04.png"]
+},
+    {
+  id: "dich-vu-thiet-ke-htdv-05",
+  group: "Dịch vụ tư vấn thiết kế",
+  category: "Dịch vụ tư vấn thiết kế",
+  title: "Dịch vụ tư vấn & thiết kế quà tặng HTDV-05",
+  meta: "Tư vấn ý tưởng, lên mockup 3D · thiết kế nhận diện riêng",
+  price: "Giá: Liên hệ",
+  image: "assets/images/dich-vu-thiet-ke-05.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ tư vấn và thiết kế bao bì, bộ quà tặng doanh nghiệp, ấn phẩm nhận diện thương hiệu chuyên nghiệp theo ngân sách và sự kiện.",
+  checks: ["Tư vấn phương án quà tặng phù hợp mục tiêu & ngân sách","Thiết kế mockup trực quan trước khi sản xuất","Chỉnh sửa linh hoạt, đồng bộ bộ nhận diện thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTDV-05" },
+    { k: "Danh mục", v: "Dịch vụ tư vấn thiết kế / Dịch vụ tư vấn thiết kế" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/dich-vu-thiet-ke-05.png"]
+},
+    {
+  id: "hatami-k57-htk57-01",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K57",
+  title: "Giấy in nhiệt HATAMI K57 HTK57-01",
+  meta: "Khổ giấy 57mm · nguyên liệu OJI không BPA/BPS, in sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k57-01.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 57mm sản xuất từ nguyên liệu OJI cao cấp, không chứa BPA/BPS, cho bản in sắc nét và bảo vệ đầu in máy POS.",
+  checks: ["Khổ giấy chuẩn K57 (57mm), đóng gói bọc bạc chống ẩm","Không chứa BPA/BPS, an toàn cho sức khỏe","Chữ in đậm rõ nét, bền màu, ít bụi giấy"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK57-01" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K57" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k57-01.png"]
+},
+    {
+  id: "hatami-k57-htk57-02",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K57",
+  title: "Giấy in nhiệt HATAMI K57 HTK57-02",
+  meta: "Khổ giấy 57mm · nguyên liệu OJI không BPA/BPS, in sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k57-02.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 57mm sản xuất từ nguyên liệu OJI cao cấp, không chứa BPA/BPS, cho bản in sắc nét và bảo vệ đầu in máy POS.",
+  checks: ["Khổ giấy chuẩn K57 (57mm), đóng gói bọc bạc chống ẩm","Không chứa BPA/BPS, an toàn cho sức khỏe","Chữ in đậm rõ nét, bền màu, ít bụi giấy"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK57-02" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K57" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k57-02.png"]
+},
+    {
+  id: "hatami-k57-htk57-03",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K57",
+  title: "Giấy in nhiệt HATAMI K57 HTK57-03",
+  meta: "Khổ giấy 57mm · nguyên liệu OJI không BPA/BPS, in sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k57-03.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 57mm sản xuất từ nguyên liệu OJI cao cấp, không chứa BPA/BPS, cho bản in sắc nét và bảo vệ đầu in máy POS.",
+  checks: ["Khổ giấy chuẩn K57 (57mm), đóng gói bọc bạc chống ẩm","Không chứa BPA/BPS, an toàn cho sức khỏe","Chữ in đậm rõ nét, bền màu, ít bụi giấy"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK57-03" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K57" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k57-03.png"]
+},
+    {
+  id: "hatami-k57-htk57-04",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K57",
+  title: "Giấy in nhiệt HATAMI K57 HTK57-04",
+  meta: "Khổ giấy 57mm · nguyên liệu OJI không BPA/BPS, in sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k57-04.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 57mm sản xuất từ nguyên liệu OJI cao cấp, không chứa BPA/BPS, cho bản in sắc nét và bảo vệ đầu in máy POS.",
+  checks: ["Khổ giấy chuẩn K57 (57mm), đóng gói bọc bạc chống ẩm","Không chứa BPA/BPS, an toàn cho sức khỏe","Chữ in đậm rõ nét, bền màu, ít bụi giấy"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK57-04" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K57" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k57-04.png"]
+},
+    {
+  id: "hatami-k57-htk57-05",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K57",
+  title: "Giấy in nhiệt HATAMI K57 HTK57-05",
+  meta: "Khổ giấy 57mm · nguyên liệu OJI không BPA/BPS, in sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k57-05.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 57mm sản xuất từ nguyên liệu OJI cao cấp, không chứa BPA/BPS, cho bản in sắc nét và bảo vệ đầu in máy POS.",
+  checks: ["Khổ giấy chuẩn K57 (57mm), đóng gói bọc bạc chống ẩm","Không chứa BPA/BPS, an toàn cho sức khỏe","Chữ in đậm rõ nét, bền màu, ít bụi giấy"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK57-05" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K57" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k57-05.png"]
+},
+    {
+  id: "hatami-k80-htk80-01",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in nhiệt HATAMI K80 HTK80-01",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k80-01.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK80-01" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k80-01.png"]
+},
+    {
+  id: "hatami-k80-htk80-02",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in nhiệt HATAMI K80 HTK80-02",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k80-02.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK80-02" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k80-02.png"]
+},
+    {
+  id: "hatami-k80-htk80-03",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in nhiệt HATAMI K80 HTK80-03",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k80-03.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK80-03" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k80-03.png"]
+},
+    {
+  id: "hatami-k80-htk80-04",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in nhiệt HATAMI K80 HTK80-04",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-k80-04.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTK80-04" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-k80-04.png"]
+},
+    {
+  id: "hatami-chung-htgn-01",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in nhiệt nguyên liệu OJI 65 GSM – HTGN-01",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-chung-01.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTGN-01" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-chung-01.png"]
+},
+    {
+  id: "hatami-chung-htgn-02",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in bill HATAMI K80 khổ 80mm – HTGN-02",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-chung-02.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTGN-02" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-chung-02.png"]
+},
+    {
+  id: "hatami-chung-htgn-03",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K57",
+  title: "Giấy in bill HATAMI K57 khổ 57mm – HTGN-03",
+  meta: "Khổ giấy 57mm · nguyên liệu OJI không BPA/BPS, in sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-chung-03.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 57mm sản xuất từ nguyên liệu OJI cao cấp, không chứa BPA/BPS, cho bản in sắc nét và bảo vệ đầu in máy POS.",
+  checks: ["Khổ giấy chuẩn K57 (57mm), đóng gói bọc bạc chống ẩm","Không chứa BPA/BPS, an toàn cho sức khỏe","Chữ in đậm rõ nét, bền màu, ít bụi giấy"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTGN-03" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K57" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-chung-03.png"]
+},
+    {
+  id: "hatami-chung-htgn-04",
+  group: "Giấy in nhiệt HATAMI",
+  category: "Giấy in nhiệt K80",
+  title: "Giấy in nhiệt cao cấp HATAMI không BPA/BPS – HTGN-04",
+  meta: "Khổ giấy 80mm · nguyên liệu OJI 65 GSM không BPA/BPS",
+  price: "Giá: Liên hệ",
+  image: "assets/images/hatami-chung-04.png",
+  objectPosition: "50% 50%",
+  desc: "Giấy in nhiệt HATAMI khổ 80mm sản xuất từ giấy nhiệt OJI Nhật Bản, độ mịn cao, không chứa BPA/BPS, phù hợp siêu thị, nhà hàng và chuỗi bán lẻ.",
+  checks: ["Khổ giấy chuẩn K80 (80mm), đóng gói chống ẩm cẩn thận","Nguyên liệu OJI 65 GSM, không chứa BPA/BPS","Tương thích rộng rãi máy in bill, máy POS nhiệt"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTGN-04" },
+    { k: "Danh mục", v: "Giấy in nhiệt HATAMI / Giấy in nhiệt K80" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/hatami-chung-04.png"]
+},
+    {
+  id: "bao-thu-htbth-01",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-01",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-01.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-01" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-01.png"]
+},
+    {
+  id: "bao-thu-htbth-02",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-02",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-02.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-02" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-02.png"]
+},
+    {
+  id: "bao-thu-htbth-03",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-03",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-03.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-03" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-03.png"]
+},
+    {
+  id: "bao-thu-htbth-04",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-04",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-04.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-04" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-04.png"]
+},
+    {
+  id: "bao-thu-htbth-05",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-05",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-05.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-05" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-05.png"]
+},
+    {
+  id: "bao-thu-htbth-06",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-06",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-06.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-06" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-06.png"]
+},
+    {
+  id: "bao-thu-htbth-07",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-07",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-07.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-07" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-07.png"]
+},
+    {
+  id: "bao-thu-htbth-08",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-08",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-08.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-08" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-08.png"]
+},
+    {
+  id: "bao-thu-htbth-09",
+  group: "In ấn gia công",
+  category: "Bao thư",
+  title: "In bao thư doanh nghiệp HTBTH-09",
+  meta: "Giấy Ford/Couché/Kraft · in offset sắc nét, bế dán chuẩn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bao-thu-09.png",
+  objectPosition: "50% 50%",
+  desc: "Bao thư doanh nghiệp thiết kế và in ấn đồng bộ nhận diện thương hiệu, đầy đủ kích thước A4, A5, A6 (DL), gia công bế dán sắc nét.",
+  checks: ["Đa dạng kích thước tiêu chuẩn A4, A5, A6 (DL)","In offset sắc nét, chuẩn màu nhận diện thương hiệu","Tùy chọn keo dán sẵn, cửa sổ bóng kính theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTH-09" },
+    { k: "Danh mục", v: "In ấn gia công / Bao thư" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bao-thu-09.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-01",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-01",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-01.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-01" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-01.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-02",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-02",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-02.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-02" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-02.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-03",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-03",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-03.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-03" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-03.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-04",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-04",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-04.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-04" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-04.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-05",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-05",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-05.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-05" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-05.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-06",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-06",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-06.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-06" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-06.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-07",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-07",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-07.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-07" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-07.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-08",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-08",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-08.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-08" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-08.png"]
+},
+    {
+  id: "bia-trinh-ky-htbtk-09",
+  group: "In ấn gia công",
+  category: "Bìa trình ký",
+  title: "Bìa trình ký / Folder doanh nghiệp HTBTK-09",
+  meta: "Bìa cứng / da PU / giấy bồi · ép kim, in logo theo yêu cầu",
+  price: "Giá: Liên hệ",
+  image: "assets/images/bia-trinh-ky-09.png",
+  objectPosition: "50% 50%",
+  desc: "Bìa trình ký, kẹp hồ sơ doanh nghiệp gia công chỉn chu, tiện dụng trong hội họp và ký kết, nâng tầm hình ảnh chuyên nghiệp.",
+  checks: ["Chất liệu giấy bồi, bìa cứng hoặc da PU bền đẹp","Tích hợp tai cài danh thiếp, kẹp kim loại chắc chắn","Hỗ trợ in offset, ép kim, dập chìm logo thương hiệu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTBTK-09" },
+    { k: "Danh mục", v: "In ấn gia công / Bìa trình ký" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/bia-trinh-ky-09.png"]
+},
+    {
+  id: "catalogue-htctl-01",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-01",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-01.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-01" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-01.png"]
+},
+    {
+  id: "catalogue-htctl-02",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-02",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-02.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-02" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-02.png"]
+},
+    {
+  id: "catalogue-htctl-03",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-03",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-03.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-03" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-03.png"]
+},
+    {
+  id: "catalogue-htctl-04",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-04",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-04.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-04" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-04.png"]
+},
+    {
+  id: "catalogue-htctl-05",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-05",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-05.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-05" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-05.png"]
+},
+    {
+  id: "catalogue-htctl-06",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-06",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-06.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-06" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-06.png"]
+},
+    {
+  id: "catalogue-htctl-07",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-07",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-07.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-07" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-07.png"]
+},
+    {
+  id: "catalogue-htctl-08",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-08",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-08.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-08" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-08.png"]
+},
+    {
+  id: "catalogue-htctl-09",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-09",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-09.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-09" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-09.png"]
+},
+    {
+  id: "catalogue-htctl-10",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-10",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-10.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-10" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-10.png"]
+},
+    {
+  id: "catalogue-htctl-11",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-11",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-11.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-11" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-11.png"]
+},
+    {
+  id: "catalogue-htctl-12",
+  group: "In ấn gia công",
+  category: "Catalogue",
+  title: "In catalogue / brochure doanh nghiệp HTCTL-12",
+  meta: "Giấy Couché định lượng cao · đóng ghim/keo gáy sắc nét",
+  price: "Giá: Liên hệ",
+  image: "assets/images/catalogue-12.png",
+  objectPosition: "50% 50%",
+  desc: "Catalogue và brochure giới thiệu sản phẩm, năng lực công ty với màu in trung thực, bố cục sang trọng và nhiều quy cách đóng cuốn.",
+  checks: ["In offset/kỹ thuật số sắc nét, màu chuẩn thiết kế","Đa dạng định lượng giấy & cán màng mờ/bóng","Đóng cuốn bấm kim, keo gáy nhiệt hoặc lò xo theo yêu cầu"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTCTL-12" },
+    { k: "Danh mục", v: "In ấn gia công / Catalogue" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/catalogue-12.png"]
+},
+    {
+  id: "namecard-htnc-01",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-01",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-01.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-01" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-01.png"]
+},
+    {
+  id: "namecard-htnc-02",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-02",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-02.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-02" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-02.png"]
+},
+    {
+  id: "namecard-htnc-03",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-03",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-03.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-03" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-03.png"]
+},
+    {
+  id: "namecard-htnc-04",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-04",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-04.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-04" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-04.png"]
+},
+    {
+  id: "namecard-htnc-05",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-05",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-05.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-05" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-05.png"]
+},
+    {
+  id: "namecard-htnc-06",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-06",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-06.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-06" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-06.png"]
+},
+    {
+  id: "namecard-htnc-07",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-07",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-07.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-07" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-07.png"]
+},
+    {
+  id: "namecard-htnc-08",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-08",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-08.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-08" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-08.png"]
+},
+    {
+  id: "namecard-htnc-09",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-09",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-09.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-09" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-09.png"]
+},
+    {
+  id: "namecard-htnc-10",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-10",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-10.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-10" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-10.png"]
+},
+    {
+  id: "namecard-htnc-11",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-11",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-11.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-11" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-11.png"]
+},
+    {
+  id: "namecard-htnc-12",
+  group: "In ấn gia công",
+  category: "Namecard",
+  title: "In namecard / danh thiếp cao cấp HTNC-12",
+  meta: "Giấy Couché / mỹ thuật · cán mờ, ép kim, bo góc tinh tế",
+  price: "Giá: Liên hệ",
+  image: "assets/images/namecard-12.png",
+  objectPosition: "50% 50%",
+  desc: "Danh thiếp doanh nghiệp in sắc nét trên giấy Couché hoặc giấy mỹ thuật cao cấp, tùy chọn ép kim, dập nổi, phủ UV định hình.",
+  checks: ["Giấy C300 hoặc giấy mỹ thuật nhập khẩu dày dặn","Cán màng mờ/bóng, bo góc, ép kim logo nổi bật","In nhanh đúng tiến độ, màu sắc đồng đều"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTNC-12" },
+    { k: "Danh mục", v: "In ấn gia công / Namecard" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/namecard-12.png"]
+},
+    {
+  id: "nhan-dan-htnd-01",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-01",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-01.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-01" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-01.png"]
+},
+    {
+  id: "nhan-dan-htnd-02",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-02",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-02.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-02" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-02.png"]
+},
+    {
+  id: "nhan-dan-htnd-03",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-03",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-03.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-03" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-03.png"]
+},
+    {
+  id: "nhan-dan-htnd-04",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-04",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-04.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-04" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-04.png"]
+},
+    {
+  id: "nhan-dan-htnd-05",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-05",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-05.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-05" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-05.png"]
+},
+    {
+  id: "nhan-dan-htnd-06",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-06",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-06.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-06" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-06.png"]
+},
+    {
+  id: "nhan-dan-htnd-07",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-07",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-07.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-07" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-07.png"]
+},
+    {
+  id: "nhan-dan-htnd-08",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-08",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-08.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-08" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-08.png"]
+},
+    {
+  id: "nhan-dan-htnd-09",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-09",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-09.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-09" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-09.png"]
+},
+    {
+  id: "nhan-dan-htnd-10",
+  group: "In ấn gia công",
+  category: "Nhãn dán",
+  title: "In nhãn dán / tem decal theo yêu cầu HTND-10",
+  meta: "Decal giấy / nhựa / kraft · bế demi sắc nét, bám dính tốt",
+  price: "Giá: Liên hệ",
+  image: "assets/images/nhan-dan-10.png",
+  objectPosition: "50% 50%",
+  desc: "Tem nhãn dán sản phẩm in sắc nét trên decal giấy, decal nhựa chống nước hoặc kraft, bế thành phẩm cuộn/tờ tiện lợi.",
+  checks: ["Đa dạng chất liệu: decal giấy, nhựa sữa, trong suốt, kraft","Keo bám dính tốt, chống bong tróc & chống ẩm","Bế tròn, vuông, bo góc hoặc theo biên dạng riêng"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTND-10" },
+    { k: "Danh mục", v: "In ấn gia công / Nhãn dán" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/nhan-dan-10.png"]
+},
+    {
+  id: "poster-standee-htps-01",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-01",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-01.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-01" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-01.png"]
+},
+    {
+  id: "poster-standee-htps-02",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-02",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-02.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-02" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-02.png"]
+},
+    {
+  id: "poster-standee-htps-03",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-03",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-03.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-03" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-03.png"]
+},
+    {
+  id: "poster-standee-htps-04",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-04",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-04.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-04" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-04.png"]
+},
+    {
+  id: "poster-standee-htps-05",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-05",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-05.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-05" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-05.png"]
+},
+    {
+  id: "poster-standee-htps-06",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-06",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-06.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-06" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-06.png"]
+},
+    {
+  id: "poster-standee-htps-07",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-07",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-07.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-07" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-07.png"]
+},
+    {
+  id: "poster-standee-htps-08",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-08",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-08.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-08" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-08.png"]
+},
+    {
+  id: "poster-standee-htps-09",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-09",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-09.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-09" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-09.png"]
+},
+    {
+  id: "poster-standee-htps-10",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-10",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-10.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-10" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-10.png"]
+},
+    {
+  id: "poster-standee-htps-11",
+  group: "In ấn gia công",
+  category: "Poster – băng rôn – standee",
+  title: "In poster – băng rôn – standee HTPS-11",
+  meta: "PP / bạt hiflex / backlit · in khổ lớn sắc nét cho sự kiện",
+  price: "Giá: Liên hệ",
+  image: "assets/images/poster-standee-11.png",
+  objectPosition: "50% 50%",
+  desc: "Dịch vụ in ấn quảng cáo khổ lớn gồm poster, băng rôn, standee chữ X và standee cuốn nhôm phục vụ hội nghị, khai trương và showroom.",
+  checks: ["Hình ảnh sắc nét, màu tươi nổi bật cả trong nhà & ngoài trời","Đa dạng chất liệu PP, Hiflex, decal bồi format","Cung cấp kèm chân standee chữ X, cuốn nhôm chắc chắn"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTPS-11" },
+    { k: "Danh mục", v: "In ấn gia công / Poster – băng rôn – standee" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/poster-standee-11.png"]
+},
+    {
+  id: "tui-giay-httg-01",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-01",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-01.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-01" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-01.png"]
+},
+    {
+  id: "tui-giay-httg-02",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-02",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-02.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-02" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-02.png"]
+},
+    {
+  id: "tui-giay-httg-03",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-03",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-03.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-03" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-03.png"]
+},
+    {
+  id: "tui-giay-httg-04",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-04",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-04.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-04" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-04.png"]
+},
+    {
+  id: "tui-giay-httg-05",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-05",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-05.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-05" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-05.png"]
+},
+    {
+  id: "tui-giay-httg-06",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-06",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-06.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-06" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-06.png"]
+},
+    {
+  id: "tui-giay-httg-07",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-07",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-07.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-07" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-07.png"]
+},
+    {
+  id: "tui-giay-httg-08",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-08",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-08.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-08" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-08.png"]
+},
+    {
+  id: "tui-giay-httg-09",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-09",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-09.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-09" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-09.png"]
+},
+    {
+  id: "tui-giay-httg-10",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-10",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-10.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-10" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-10.png"]
+},
+    {
+  id: "tui-giay-httg-11",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-11",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-11.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-11" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-11.png"]
+},
+    {
+  id: "tui-giay-httg-12",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-12",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-12.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-12" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-12.png"]
+},
+    {
+  id: "tui-giay-httg-13",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-13",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-13.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-13" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-13.png"]
+},
+    {
+  id: "tui-giay-httg-14",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-14",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-14.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-14" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-14.png"]
+},
+    {
+  id: "tui-giay-httg-15",
+  group: "In ấn gia công",
+  category: "Túi giấy",
+  title: "In túi giấy thương hiệu HTTG-15",
+  meta: "Giấy Ivory / Kraft / Couché · ép kim, quai dây chắc chắn",
+  price: "Giá: Liên hệ",
+  image: "assets/images/tui-giay-15.png",
+  objectPosition: "50% 50%",
+  desc: "Túi giấy quà tặng và túi bán lẻ thiết kế riêng theo nhận diện thương hiệu, đáy bồi cứng chịu lực tốt, gia công ép kim/UV tinh tế.",
+  checks: ["Giấy Ivory, Couché hoặc Kraft thân thiện môi trường","Gia công ép kim, dập nổi, cán màng mờ/bóng sang trọng","Đa dạng quai dây dù, ruy băng, dây xoắn chịu lực"],
+  specs: [
+    { k: "Mã sản phẩm", v: "HTTG-15" },
+    { k: "Danh mục", v: "In ấn gia công / Túi giấy" },
+    { k: "Giá", v: "Liên hệ báo giá" }
+  ],
+  gallery: ["assets/images/tui-giay-15.png"]
+},
+    {
+      id: "ao-thun-htat-01",
+      group: "Quà tặng doanh nghiệp",
+      category: "Áo thun thiết kế",
+      title: "Áo thun thiết kế in/thêu logo HTAT-01",
+      meta: "Cotton / cá sấu co giãn · in lụa, chuyển nhiệt, thêu logo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/ao-thun-01.png",
+      objectPosition: "50% 50%",
+      desc: "Áo thun đồng phục và quà tặng doanh nghiệp may chắc chắn, chất vải thoáng mát, nhận thiết kế và in/thêu logo theo bộ nhận diện thương hiệu.",
+      checks: ["Chất vải cotton/cá sấu thoáng mát, giữ form tốt","Đa dạng màu sắc \u0026 đầy đủ size nam/nữ","In lụa, in chuyển nhiệt hoặc thêu logo sắc nét"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTAT-01" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Áo thun thiết kế" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/ao-thun-01.png"]
+    },
+    {
+      id: "ao-thun-htat-02",
+      group: "Quà tặng doanh nghiệp",
+      category: "Áo thun thiết kế",
+      title: "Áo thun thiết kế in/thêu logo HTAT-02",
+      meta: "Cotton / cá sấu co giãn · in lụa, chuyển nhiệt, thêu logo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/ao-thun-02.png",
+      objectPosition: "50% 50%",
+      desc: "Áo thun đồng phục và quà tặng doanh nghiệp may chắc chắn, chất vải thoáng mát, nhận thiết kế và in/thêu logo theo bộ nhận diện thương hiệu.",
+      checks: ["Chất vải cotton/cá sấu thoáng mát, giữ form tốt","Đa dạng màu sắc \u0026 đầy đủ size nam/nữ","In lụa, in chuyển nhiệt hoặc thêu logo sắc nét"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTAT-02" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Áo thun thiết kế" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/ao-thun-02.png"]
+    },
+    {
+      id: "ao-thun-htat-03",
+      group: "Quà tặng doanh nghiệp",
+      category: "Áo thun thiết kế",
+      title: "Áo thun thiết kế in/thêu logo HTAT-03",
+      meta: "Cotton / cá sấu co giãn · in lụa, chuyển nhiệt, thêu logo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/ao-thun-03.png",
+      objectPosition: "50% 50%",
+      desc: "Áo thun đồng phục và quà tặng doanh nghiệp may chắc chắn, chất vải thoáng mát, nhận thiết kế và in/thêu logo theo bộ nhận diện thương hiệu.",
+      checks: ["Chất vải cotton/cá sấu thoáng mát, giữ form tốt","Đa dạng màu sắc \u0026 đầy đủ size nam/nữ","In lụa, in chuyển nhiệt hoặc thêu logo sắc nét"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTAT-03" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Áo thun thiết kế" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/ao-thun-03.png"]
+    },
+    {
+      id: "ao-thun-htat-04",
+      group: "Quà tặng doanh nghiệp",
+      category: "Áo thun thiết kế",
+      title: "Áo thun thiết kế in/thêu logo HTAT-04",
+      meta: "Cotton / cá sấu co giãn · in lụa, chuyển nhiệt, thêu logo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/ao-thun-04.png",
+      objectPosition: "50% 50%",
+      desc: "Áo thun đồng phục và quà tặng doanh nghiệp may chắc chắn, chất vải thoáng mát, nhận thiết kế và in/thêu logo theo bộ nhận diện thương hiệu.",
+      checks: ["Chất vải cotton/cá sấu thoáng mát, giữ form tốt","Đa dạng màu sắc \u0026 đầy đủ size nam/nữ","In lụa, in chuyển nhiệt hoặc thêu logo sắc nét"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTAT-04" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Áo thun thiết kế" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/ao-thun-04.png"]
+    },
+    {
+      id: "ao-thun-htat-05",
+      group: "Quà tặng doanh nghiệp",
+      category: "Áo thun thiết kế",
+      title: "Áo thun thiết kế in/thêu logo HTAT-05",
+      meta: "Cotton / cá sấu co giãn · in lụa, chuyển nhiệt, thêu logo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/ao-thun-05.png",
+      objectPosition: "50% 50%",
+      desc: "Áo thun đồng phục và quà tặng doanh nghiệp may chắc chắn, chất vải thoáng mát, nhận thiết kế và in/thêu logo theo bộ nhận diện thương hiệu.",
+      checks: ["Chất vải cotton/cá sấu thoáng mát, giữ form tốt","Đa dạng màu sắc \u0026 đầy đủ size nam/nữ","In lụa, in chuyển nhiệt hoặc thêu logo sắc nét"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTAT-05" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Áo thun thiết kế" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/ao-thun-05.png"]
+    },
+    {
+      id: "do-gia-dung-htdg-01",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồ gia dụng",
+      title: "Đồ gia dụng quà tặng in logo HTDG-01",
+      meta: "Tiện dụng hằng ngày · đóng hộp quà, in logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/do-gia-dung-01.png",
+      objectPosition: "50% 50%",
+      desc: "Sản phẩm đồ gia dụng thiết thực cho gia đình, thích hợp làm quà tặng tri ân khách hàng, công đoàn và các chương trình khuyến mãi doanh nghiệp.",
+      checks: ["Sản phẩm hữu ích, độ bền cao khi sử dụng hằng ngày","Hỗ trợ in/khắc logo thương hiệu trên sản phẩm \u0026 hộp","Đóng gói lịch sự, chiết khấu tốt cho đơn số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDG-01" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồ gia dụng" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/do-gia-dung-01.png"]
+    },
+    {
+      id: "do-gia-dung-htdg-02",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồ gia dụng",
+      title: "Đồ gia dụng quà tặng in logo HTDG-02",
+      meta: "Tiện dụng hằng ngày · đóng hộp quà, in logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/do-gia-dung-02.png",
+      objectPosition: "50% 50%",
+      desc: "Sản phẩm đồ gia dụng thiết thực cho gia đình, thích hợp làm quà tặng tri ân khách hàng, công đoàn và các chương trình khuyến mãi doanh nghiệp.",
+      checks: ["Sản phẩm hữu ích, độ bền cao khi sử dụng hằng ngày","Hỗ trợ in/khắc logo thương hiệu trên sản phẩm \u0026 hộp","Đóng gói lịch sự, chiết khấu tốt cho đơn số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDG-02" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồ gia dụng" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/do-gia-dung-02.png"]
+    },
+    {
+      id: "do-gia-dung-htdg-03",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồ gia dụng",
+      title: "Đồ gia dụng quà tặng in logo HTDG-03",
+      meta: "Tiện dụng hằng ngày · đóng hộp quà, in logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/do-gia-dung-03.png",
+      objectPosition: "50% 50%",
+      desc: "Sản phẩm đồ gia dụng thiết thực cho gia đình, thích hợp làm quà tặng tri ân khách hàng, công đoàn và các chương trình khuyến mãi doanh nghiệp.",
+      checks: ["Sản phẩm hữu ích, độ bền cao khi sử dụng hằng ngày","Hỗ trợ in/khắc logo thương hiệu trên sản phẩm \u0026 hộp","Đóng gói lịch sự, chiết khấu tốt cho đơn số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDG-03" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồ gia dụng" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/do-gia-dung-03.png"]
+    },
+    {
+      id: "do-gia-dung-htdg-04",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồ gia dụng",
+      title: "Đồ gia dụng quà tặng in logo HTDG-04",
+      meta: "Tiện dụng hằng ngày · đóng hộp quà, in logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/do-gia-dung-04.png",
+      objectPosition: "50% 50%",
+      desc: "Sản phẩm đồ gia dụng thiết thực cho gia đình, thích hợp làm quà tặng tri ân khách hàng, công đoàn và các chương trình khuyến mãi doanh nghiệp.",
+      checks: ["Sản phẩm hữu ích, độ bền cao khi sử dụng hằng ngày","Hỗ trợ in/khắc logo thương hiệu trên sản phẩm \u0026 hộp","Đóng gói lịch sự, chiết khấu tốt cho đơn số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDG-04" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồ gia dụng" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/do-gia-dung-04.png"]
+    },
+    {
+      id: "do-gia-dung-htdg-05",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồ gia dụng",
+      title: "Đồ gia dụng quà tặng in logo HTDG-05",
+      meta: "Tiện dụng hằng ngày · đóng hộp quà, in logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/do-gia-dung-05.png",
+      objectPosition: "50% 50%",
+      desc: "Sản phẩm đồ gia dụng thiết thực cho gia đình, thích hợp làm quà tặng tri ân khách hàng, công đoàn và các chương trình khuyến mãi doanh nghiệp.",
+      checks: ["Sản phẩm hữu ích, độ bền cao khi sử dụng hằng ngày","Hỗ trợ in/khắc logo thương hiệu trên sản phẩm \u0026 hộp","Đóng gói lịch sự, chiết khấu tốt cho đơn số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDG-05" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồ gia dụng" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/do-gia-dung-05.png"]
+    },
+    {
+      id: "do-gia-dung-htdg-06",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồ gia dụng",
+      title: "Đồ gia dụng quà tặng in logo HTDG-06",
+      meta: "Tiện dụng hằng ngày · đóng hộp quà, in logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/do-gia-dung-06.png",
+      objectPosition: "50% 50%",
+      desc: "Sản phẩm đồ gia dụng thiết thực cho gia đình, thích hợp làm quà tặng tri ân khách hàng, công đoàn và các chương trình khuyến mãi doanh nghiệp.",
+      checks: ["Sản phẩm hữu ích, độ bền cao khi sử dụng hằng ngày","Hỗ trợ in/khắc logo thương hiệu trên sản phẩm \u0026 hộp","Đóng gói lịch sự, chiết khấu tốt cho đơn số lượng lớn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDG-06" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồ gia dụng" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/do-gia-dung-06.png"]
+    },
+    {
+      id: "dong-ho-htdh-01",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-01",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-01.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-01" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-01.png"]
+    },
+    {
+      id: "dong-ho-htdh-02",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-02",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-02.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-02" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-02.png"]
+    },
+    {
+      id: "dong-ho-htdh-03",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-03",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-03.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-03" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-03.png"]
+    },
+    {
+      id: "dong-ho-htdh-04",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-04",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-04.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-04" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-04.png"]
+    },
+    {
+      id: "dong-ho-htdh-05",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-05",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-05.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-05" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-05.png"]
+    },
+    {
+      id: "dong-ho-htdh-06",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-06",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-06.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-06" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-06.png"]
+    },
+    {
+      id: "dong-ho-htdh-07",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-07",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-07.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-07" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-07.png"]
+    },
+    {
+      id: "dong-ho-htdh-08",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-08",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-08.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-08" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-08.png"]
+    },
+    {
+      id: "dong-ho-htdh-09",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-09",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-09.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-09" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-09.png"]
+    },
+    {
+      id: "dong-ho-htdh-10",
+      group: "Quà tặng doanh nghiệp",
+      category: "Đồng hồ",
+      title: "Đồng hồ treo tường in logo HTDH-10",
+      meta: "Máy chạy êm · in logo mặt số theo nhận diện thương hiệu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/dong-ho-10.png",
+      objectPosition: "50% 50%",
+      desc: "Đồng hồ treo tường quà tặng doanh nghiệp thiết kế trang nhã, bộ máy bền bỉ chạy êm, in logo nổi bật trên mặt số giúp thương hiệu hiện diện mỗi ngày.",
+      checks: ["Bộ máy kim trôi êm ái, độ chính xác cao","Mặt kính trong suốt, khung viền bền đẹp nhiều màu sắc","In logo sắc nét trên mặt số, kèm hộp đựng riêng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTDH-10" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Đồng hồ" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/dong-ho-10.png"]
+    },
+    {
+      id: "trung-thu-3b-httt3-01",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 3 bánh",
+      title: "Hộp bánh Trung Thu 3 bánh cao cấp HTTT3-01",
+      meta: "Hộp cứng thiết kế sang trọng · in/ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-3b-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 3 bánh thiết kế tinh tế, kết cấu hộp cứng chắc chắn, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Tết Đoàn Viên.",
+      checks: ["Thiết kế hộp 3 bánh sang trọng, khay định hình chắc chắn","Hỗ trợ ép kim/in logo thương hiệu trên hộp và túi giấy","Tùy chọn phối vị bánh theo ngân sách doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT3-01" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 3 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-3b-01.jpg"]
+    },
+    {
+      id: "trung-thu-3b-httt3-02",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 3 bánh",
+      title: "Hộp bánh Trung Thu 3 bánh cao cấp HTTT3-02",
+      meta: "Hộp cứng thiết kế sang trọng · in/ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-3b-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 3 bánh thiết kế tinh tế, kết cấu hộp cứng chắc chắn, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Tết Đoàn Viên.",
+      checks: ["Thiết kế hộp 3 bánh sang trọng, khay định hình chắc chắn","Hỗ trợ ép kim/in logo thương hiệu trên hộp và túi giấy","Tùy chọn phối vị bánh theo ngân sách doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT3-02" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 3 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-3b-02.jpg"]
+    },
+    {
+      id: "trung-thu-3b-httt3-03",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 3 bánh",
+      title: "Hộp bánh Trung Thu 3 bánh cao cấp HTTT3-03",
+      meta: "Hộp cứng thiết kế sang trọng · in/ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-3b-03.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 3 bánh thiết kế tinh tế, kết cấu hộp cứng chắc chắn, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Tết Đoàn Viên.",
+      checks: ["Thiết kế hộp 3 bánh sang trọng, khay định hình chắc chắn","Hỗ trợ ép kim/in logo thương hiệu trên hộp và túi giấy","Tùy chọn phối vị bánh theo ngân sách doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT3-03" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 3 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-3b-03.jpg"]
+    },
+    {
+      id: "trung-thu-3b-httt3-04",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 3 bánh",
+      title: "Hộp bánh Trung Thu 3 bánh cao cấp HTTT3-04",
+      meta: "Hộp cứng thiết kế sang trọng · in/ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-3b-04.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 3 bánh thiết kế tinh tế, kết cấu hộp cứng chắc chắn, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Tết Đoàn Viên.",
+      checks: ["Thiết kế hộp 3 bánh sang trọng, khay định hình chắc chắn","Hỗ trợ ép kim/in logo thương hiệu trên hộp và túi giấy","Tùy chọn phối vị bánh theo ngân sách doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT3-04" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 3 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-3b-04.jpg"]
+    },
+    {
+      id: "trung-thu-3b-httt3-05",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 3 bánh",
+      title: "Hộp bánh Trung Thu 3 bánh cao cấp HTTT3-05",
+      meta: "Hộp cứng thiết kế sang trọng · in/ép kim logo doanh nghiệp",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-3b-05.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 3 bánh thiết kế tinh tế, kết cấu hộp cứng chắc chắn, phù hợp biếu tặng đối tác, khách hàng và nhân viên dịp Tết Đoàn Viên.",
+      checks: ["Thiết kế hộp 3 bánh sang trọng, khay định hình chắc chắn","Hỗ trợ ép kim/in logo thương hiệu trên hộp và túi giấy","Tùy chọn phối vị bánh theo ngân sách doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT3-05" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 3 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-3b-05.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-01",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-01",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-01" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-01.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-02",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-02",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-02" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-02.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-03",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-03",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-03.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-03" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-03.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-04",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-04",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-04.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-04" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-04.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-05",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-05",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-05.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-05" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-05.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-06",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-06",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-06.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-06" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-06.jpg"]
+    },
+    {
+      id: "trung-thu-4b-httt4-07",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 4 bánh",
+      title: "Hộp bánh Trung Thu 4 bánh cao cấp HTTT4-07",
+      meta: "Hộp cứng 4 bánh · thiết kế lễ hội, ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-4b-07.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 4 bánh sang trọng mang đậm sắc màu đoàn viên, gia công hộp cứng sắc nét, kèm túi giấy đồng bộ cho doanh nghiệp biếu tặng.",
+      checks: ["Quy cách 4 bánh chuẩn đẹp, họa tiết Trung Thu tinh xảo","Gia công hộp cứng bồi mỹ thuật, khay lót cao cấp","In ấn/ép kim logo doanh nghiệp số lượng lớn đúng hẹn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT4-07" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 4 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-4b-07.jpg"]
+    },
+    {
+      id: "trung-thu-6b-httt6-01",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 6 bánh",
+      title: "Hộp bánh Trung Thu 6 bánh cao cấp HTTT6-01",
+      meta: "Hộp quà 6 bánh sang trọng · thích hợp biếu đối tác VIP",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-6b-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 6 bánh đẳng cấp, thiết kế lịch lãm và chỉn chu từng chi tiết, lựa chọn lý tưởng để tri ân đối tác và khách hàng quan trọng.",
+      checks: ["Hộp 6 bánh quy mô trang trọng, túi giấy đồng bộ","Chế tác sắc nét, tùy chọn ép kim, dập nổi logo","Phối đa dạng hương vị bánh nướng/dẻo theo yêu cầu"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT6-01" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 6 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-6b-01.jpg"]
+    },
+    {
+      id: "trung-thu-6b-httt6-02",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 6 bánh",
+      title: "Hộp bánh Trung Thu 6 bánh cao cấp HTTT6-02",
+      meta: "Hộp quà 6 bánh sang trọng · thích hợp biếu đối tác VIP",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-6b-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 6 bánh đẳng cấp, thiết kế lịch lãm và chỉn chu từng chi tiết, lựa chọn lý tưởng để tri ân đối tác và khách hàng quan trọng.",
+      checks: ["Hộp 6 bánh quy mô trang trọng, túi giấy đồng bộ","Chế tác sắc nét, tùy chọn ép kim, dập nổi logo","Phối đa dạng hương vị bánh nướng/dẻo theo yêu cầu"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT6-02" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 6 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-6b-02.jpg"]
+    },
+    {
+      id: "trung-thu-6b-httt6-03",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 6 bánh",
+      title: "Hộp bánh Trung Thu 6 bánh cao cấp HTTT6-03",
+      meta: "Hộp quà 6 bánh sang trọng · thích hợp biếu đối tác VIP",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-6b-03.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 6 bánh đẳng cấp, thiết kế lịch lãm và chỉn chu từng chi tiết, lựa chọn lý tưởng để tri ân đối tác và khách hàng quan trọng.",
+      checks: ["Hộp 6 bánh quy mô trang trọng, túi giấy đồng bộ","Chế tác sắc nét, tùy chọn ép kim, dập nổi logo","Phối đa dạng hương vị bánh nướng/dẻo theo yêu cầu"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT6-03" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 6 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-6b-03.jpg"]
+    },
+    {
+      id: "trung-thu-6b-httt6-04",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 6 bánh",
+      title: "Hộp bánh Trung Thu 6 bánh cao cấp HTTT6-04",
+      meta: "Hộp quà 6 bánh sang trọng · thích hợp biếu đối tác VIP",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-6b-04.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 6 bánh đẳng cấp, thiết kế lịch lãm và chỉn chu từng chi tiết, lựa chọn lý tưởng để tri ân đối tác và khách hàng quan trọng.",
+      checks: ["Hộp 6 bánh quy mô trang trọng, túi giấy đồng bộ","Chế tác sắc nét, tùy chọn ép kim, dập nổi logo","Phối đa dạng hương vị bánh nướng/dẻo theo yêu cầu"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT6-04" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 6 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-6b-04.jpg"]
+    },
+    {
+      id: "trung-thu-6b-httt6-05",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 6 bánh",
+      title: "Hộp bánh Trung Thu 6 bánh cao cấp HTTT6-05",
+      meta: "Hộp quà 6 bánh sang trọng · thích hợp biếu đối tác VIP",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-6b-05.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 6 bánh đẳng cấp, thiết kế lịch lãm và chỉn chu từng chi tiết, lựa chọn lý tưởng để tri ân đối tác và khách hàng quan trọng.",
+      checks: ["Hộp 6 bánh quy mô trang trọng, túi giấy đồng bộ","Chế tác sắc nét, tùy chọn ép kim, dập nổi logo","Phối đa dạng hương vị bánh nướng/dẻo theo yêu cầu"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT6-05" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 6 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-6b-05.jpg"]
+    },
+    {
+      id: "trung-thu-6b-httt6-06",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 6 bánh",
+      title: "Hộp bánh Trung Thu 6 bánh cao cấp HTTT6-06",
+      meta: "Hộp quà 6 bánh sang trọng · thích hợp biếu đối tác VIP",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-6b-06.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 6 bánh đẳng cấp, thiết kế lịch lãm và chỉn chu từng chi tiết, lựa chọn lý tưởng để tri ân đối tác và khách hàng quan trọng.",
+      checks: ["Hộp 6 bánh quy mô trang trọng, túi giấy đồng bộ","Chế tác sắc nét, tùy chọn ép kim, dập nổi logo","Phối đa dạng hương vị bánh nướng/dẻo theo yêu cầu"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT6-06" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 6 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-6b-06.jpg"]
+    },
+    {
+      id: "trung-thu-8b-httt8-01",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 8 bánh",
+      title: "Hộp bánh Trung Thu 8 bánh VIP HTTT8-01",
+      meta: "Hộp 8 bánh bề thế · quà tặng doanh nghiệp \u0026 lãnh đạo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-8b-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 8 bánh thiết kế bề thế, sang trọng, thích hợp làm quà tặng cao cấp cho lãnh đạo, khách hàng VIP và đối tác chiến lược.",
+      checks: ["Kết cấu hộp 8 bánh chắc chắn, thẩm mỹ cao cấp","Khay định hình bảo vệ bánh an toàn khi vận chuyển","Hỗ trợ thiết kế thiệp chúc \u0026 ép kim logo doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT8-01" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 8 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-8b-01.jpg"]
+    },
+    {
+      id: "trung-thu-8b-httt8-02",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 8 bánh",
+      title: "Hộp bánh Trung Thu 8 bánh VIP HTTT8-02",
+      meta: "Hộp 8 bánh bề thế · quà tặng doanh nghiệp \u0026 lãnh đạo",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-8b-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 8 bánh thiết kế bề thế, sang trọng, thích hợp làm quà tặng cao cấp cho lãnh đạo, khách hàng VIP và đối tác chiến lược.",
+      checks: ["Kết cấu hộp 8 bánh chắc chắn, thẩm mỹ cao cấp","Khay định hình bảo vệ bánh an toàn khi vận chuyển","Hỗ trợ thiết kế thiệp chúc \u0026 ép kim logo doanh nghiệp"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT8-02" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 8 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-8b-02.jpg"]
+    },
+    {
+      id: "trung-thu-9b-httt9-01",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 9 bánh",
+      title: "Hộp bánh Trung Thu 9 bánh đặc biệt HTTT9-01",
+      meta: "Hộp 9 bánh sang trọng · thiết kế độc quyền theo yêu cầu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-9b-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 9 bánh phiên bản đặc biệt với vẻ ngoài tinh xảo, nâng tầm giá trị món quà tri ân mùa trăng rằm cho doanh nghiệp.",
+      checks: ["Quy cách 9 bánh đầy đặn, ý nghĩa sung túc đoàn viên","Hộp cứng cao cấp kèm túi xách đồng bộ sang trọng","In logo, ép kim thương hiệu theo đúng nhận diện"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT9-01" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 9 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-9b-01.jpg"]
+    },
+    {
+      id: "trung-thu-9b-httt9-02",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 9 bánh",
+      title: "Hộp bánh Trung Thu 9 bánh đặc biệt HTTT9-02",
+      meta: "Hộp 9 bánh sang trọng · thiết kế độc quyền theo yêu cầu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-9b-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 9 bánh phiên bản đặc biệt với vẻ ngoài tinh xảo, nâng tầm giá trị món quà tri ân mùa trăng rằm cho doanh nghiệp.",
+      checks: ["Quy cách 9 bánh đầy đặn, ý nghĩa sung túc đoàn viên","Hộp cứng cao cấp kèm túi xách đồng bộ sang trọng","In logo, ép kim thương hiệu theo đúng nhận diện"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT9-02" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 9 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-9b-02.jpg"]
+    },
+    {
+      id: "trung-thu-9b-httt9-03",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 9 bánh",
+      title: "Hộp bánh Trung Thu 9 bánh đặc biệt HTTT9-03",
+      meta: "Hộp 9 bánh sang trọng · thiết kế độc quyền theo yêu cầu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-9b-03.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 9 bánh phiên bản đặc biệt với vẻ ngoài tinh xảo, nâng tầm giá trị món quà tri ân mùa trăng rằm cho doanh nghiệp.",
+      checks: ["Quy cách 9 bánh đầy đặn, ý nghĩa sung túc đoàn viên","Hộp cứng cao cấp kèm túi xách đồng bộ sang trọng","In logo, ép kim thương hiệu theo đúng nhận diện"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT9-03" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 9 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-9b-03.jpg"]
+    },
+    {
+      id: "trung-thu-9b-httt9-04",
+      group: "Quà tặng Trung Thu",
+      category: "Hộp 9 bánh",
+      title: "Hộp bánh Trung Thu 9 bánh đặc biệt HTTT9-04",
+      meta: "Hộp 9 bánh sang trọng · thiết kế độc quyền theo yêu cầu",
+      price: "Giá: Liên hệ",
+      image: "assets/images/trung-thu-9b-04.jpg",
+      objectPosition: "50% 50%",
+      desc: "Hộp quà Trung Thu 9 bánh phiên bản đặc biệt với vẻ ngoài tinh xảo, nâng tầm giá trị món quà tri ân mùa trăng rằm cho doanh nghiệp.",
+      checks: ["Quy cách 9 bánh đầy đặn, ý nghĩa sung túc đoàn viên","Hộp cứng cao cấp kèm túi xách đồng bộ sang trọng","In logo, ép kim thương hiệu theo đúng nhận diện"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTTT9-04" },
+        { k: "Danh mục", v: "Quà tặng Trung Thu / Hộp 9 bánh" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/trung-thu-9b-04.jpg"]
+    },
+    {
+      id: "lich-tet-htlt-01",
+      group: "In ấn gia công",
+      category: "Lịch Tết",
+      title: "In lịch Tết doanh nghiệp HTLT-01",
+      meta: "Lịch treo tường / để bàn / bloc · in ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/lich-tet-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Dịch vụ thiết kế và in ấn lịch Tết doanh nghiệp sắc nét, đầy đủ mẫu lịch để bàn, lịch treo tường và lịch bloc ép kim logo thương hiệu.",
+      checks: ["Đa dạng mẫu lịch để bàn, treo tường lò xo, lịch bloc","Giấy in đẹp, màu sắc tươi sáng, đóng cuốn chắc chắn","Hỗ trợ thiết kế riêng hoặc ép kim logo trên mẫu có sẵn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTLT-01" },
+        { k: "Danh mục", v: "In ấn gia công / Lịch Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/lich-tet-01.jpg"]
+    },
+    {
+      id: "lich-tet-htlt-02",
+      group: "In ấn gia công",
+      category: "Lịch Tết",
+      title: "In lịch Tết doanh nghiệp HTLT-02",
+      meta: "Lịch treo tường / để bàn / bloc · in ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/lich-tet-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Dịch vụ thiết kế và in ấn lịch Tết doanh nghiệp sắc nét, đầy đủ mẫu lịch để bàn, lịch treo tường và lịch bloc ép kim logo thương hiệu.",
+      checks: ["Đa dạng mẫu lịch để bàn, treo tường lò xo, lịch bloc","Giấy in đẹp, màu sắc tươi sáng, đóng cuốn chắc chắn","Hỗ trợ thiết kế riêng hoặc ép kim logo trên mẫu có sẵn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTLT-02" },
+        { k: "Danh mục", v: "In ấn gia công / Lịch Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/lich-tet-02.jpg"]
+    },
+    {
+      id: "lich-tet-htlt-03",
+      group: "In ấn gia công",
+      category: "Lịch Tết",
+      title: "In lịch Tết doanh nghiệp HTLT-03",
+      meta: "Lịch treo tường / để bàn / bloc · in ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/lich-tet-03.jpg",
+      objectPosition: "50% 50%",
+      desc: "Dịch vụ thiết kế và in ấn lịch Tết doanh nghiệp sắc nét, đầy đủ mẫu lịch để bàn, lịch treo tường và lịch bloc ép kim logo thương hiệu.",
+      checks: ["Đa dạng mẫu lịch để bàn, treo tường lò xo, lịch bloc","Giấy in đẹp, màu sắc tươi sáng, đóng cuốn chắc chắn","Hỗ trợ thiết kế riêng hoặc ép kim logo trên mẫu có sẵn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTLT-03" },
+        { k: "Danh mục", v: "In ấn gia công / Lịch Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/lich-tet-03.jpg"]
+    },
+    {
+      id: "lich-tet-htlt-04",
+      group: "In ấn gia công",
+      category: "Lịch Tết",
+      title: "In lịch Tết doanh nghiệp HTLT-04",
+      meta: "Lịch treo tường / để bàn / bloc · in ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/lich-tet-04.jpg",
+      objectPosition: "50% 50%",
+      desc: "Dịch vụ thiết kế và in ấn lịch Tết doanh nghiệp sắc nét, đầy đủ mẫu lịch để bàn, lịch treo tường và lịch bloc ép kim logo thương hiệu.",
+      checks: ["Đa dạng mẫu lịch để bàn, treo tường lò xo, lịch bloc","Giấy in đẹp, màu sắc tươi sáng, đóng cuốn chắc chắn","Hỗ trợ thiết kế riêng hoặc ép kim logo trên mẫu có sẵn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTLT-04" },
+        { k: "Danh mục", v: "In ấn gia công / Lịch Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/lich-tet-04.jpg"]
+    },
+    {
+      id: "lich-tet-htlt-05",
+      group: "In ấn gia công",
+      category: "Lịch Tết",
+      title: "In lịch Tết doanh nghiệp HTLT-05",
+      meta: "Lịch treo tường / để bàn / bloc · in ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/lich-tet-05.jpg",
+      objectPosition: "50% 50%",
+      desc: "Dịch vụ thiết kế và in ấn lịch Tết doanh nghiệp sắc nét, đầy đủ mẫu lịch để bàn, lịch treo tường và lịch bloc ép kim logo thương hiệu.",
+      checks: ["Đa dạng mẫu lịch để bàn, treo tường lò xo, lịch bloc","Giấy in đẹp, màu sắc tươi sáng, đóng cuốn chắc chắn","Hỗ trợ thiết kế riêng hoặc ép kim logo trên mẫu có sẵn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTLT-05" },
+        { k: "Danh mục", v: "In ấn gia công / Lịch Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/lich-tet-05.jpg"]
+    },
+    {
+      id: "lich-tet-htlt-06",
+      group: "In ấn gia công",
+      category: "Lịch Tết",
+      title: "In lịch Tết doanh nghiệp HTLT-06",
+      meta: "Lịch treo tường / để bàn / bloc · in ép kim logo riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/lich-tet-06.jpg",
+      objectPosition: "50% 50%",
+      desc: "Dịch vụ thiết kế và in ấn lịch Tết doanh nghiệp sắc nét, đầy đủ mẫu lịch để bàn, lịch treo tường và lịch bloc ép kim logo thương hiệu.",
+      checks: ["Đa dạng mẫu lịch để bàn, treo tường lò xo, lịch bloc","Giấy in đẹp, màu sắc tươi sáng, đóng cuốn chắc chắn","Hỗ trợ thiết kế riêng hoặc ép kim logo trên mẫu có sẵn"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTLT-06" },
+        { k: "Danh mục", v: "In ấn gia công / Lịch Tết" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/lich-tet-06.jpg"]
+    },
+    {
+      id: "qua-ky-niem-htkn-01",
+      group: "Quà tặng doanh nghiệp",
+      category: "Quà kỷ niệm",
+      title: "Quà kỷ niệm doanh nghiệp HTKN-01",
+      meta: "Quà tặng kỷ niệm thành lập · khắc logo & lời chúc riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/qua-ky-niem-01.jpg",
+      objectPosition: "50% 50%",
+      desc: "Quà kỷ niệm doanh nghiệp mang dấu ấn riêng cho các dịp kỷ niệm thành lập, tri ân nhân sự gắn bó, đại hội và sự kiện đặc biệt.",
+      checks: ["Thiết kế trang trọng, phù hợp lễ kỷ niệm \u0026 vinh danh","Khắc laser/in UV logo, tên đơn vị và mốc thời gian","Kèm hộp quà lịch sự, bảo vệ an toàn khi trao tặng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTKN-01" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Quà kỷ niệm" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/qua-ky-niem-01.jpg"]
+    },
+    {
+      id: "qua-ky-niem-htkn-02",
+      group: "Quà tặng doanh nghiệp",
+      category: "Quà kỷ niệm",
+      title: "Quà kỷ niệm doanh nghiệp HTKN-02",
+      meta: "Quà tặng kỷ niệm thành lập · khắc logo & lời chúc riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/qua-ky-niem-02.jpg",
+      objectPosition: "50% 50%",
+      desc: "Quà kỷ niệm doanh nghiệp mang dấu ấn riêng cho các dịp kỷ niệm thành lập, tri ân nhân sự gắn bó, đại hội và sự kiện đặc biệt.",
+      checks: ["Thiết kế trang trọng, phù hợp lễ kỷ niệm \u0026 vinh danh","Khắc laser/in UV logo, tên đơn vị và mốc thời gian","Kèm hộp quà lịch sự, bảo vệ an toàn khi trao tặng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTKN-02" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Quà kỷ niệm" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/qua-ky-niem-02.jpg"]
+    },
+    {
+      id: "qua-ky-niem-htkn-03",
+      group: "Quà tặng doanh nghiệp",
+      category: "Quà kỷ niệm",
+      title: "Quà kỷ niệm doanh nghiệp HTKN-03",
+      meta: "Quà tặng kỷ niệm thành lập · khắc logo & lời chúc riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/qua-ky-niem-03.jpg",
+      objectPosition: "50% 50%",
+      desc: "Quà kỷ niệm doanh nghiệp mang dấu ấn riêng cho các dịp kỷ niệm thành lập, tri ân nhân sự gắn bó, đại hội và sự kiện đặc biệt.",
+      checks: ["Thiết kế trang trọng, phù hợp lễ kỷ niệm \u0026 vinh danh","Khắc laser/in UV logo, tên đơn vị và mốc thời gian","Kèm hộp quà lịch sự, bảo vệ an toàn khi trao tặng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTKN-03" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Quà kỷ niệm" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/qua-ky-niem-03.jpg"]
+    },
+    {
+      id: "qua-ky-niem-htkn-04",
+      group: "Quà tặng doanh nghiệp",
+      category: "Quà kỷ niệm",
+      title: "Quà kỷ niệm doanh nghiệp HTKN-04",
+      meta: "Quà tặng kỷ niệm thành lập · khắc logo & lời chúc riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/qua-ky-niem-04.jpg",
+      objectPosition: "50% 50%",
+      desc: "Quà kỷ niệm doanh nghiệp mang dấu ấn riêng cho các dịp kỷ niệm thành lập, tri ân nhân sự gắn bó, đại hội và sự kiện đặc biệt.",
+      checks: ["Thiết kế trang trọng, phù hợp lễ kỷ niệm \u0026 vinh danh","Khắc laser/in UV logo, tên đơn vị và mốc thời gian","Kèm hộp quà lịch sự, bảo vệ an toàn khi trao tặng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTKN-04" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Quà kỷ niệm" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/qua-ky-niem-04.jpg"]
+    },
+    {
+      id: "qua-ky-niem-htkn-05",
+      group: "Quà tặng doanh nghiệp",
+      category: "Quà kỷ niệm",
+      title: "Quà kỷ niệm doanh nghiệp HTKN-05",
+      meta: "Quà tặng kỷ niệm thành lập · khắc logo & lời chúc riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/qua-ky-niem-05.jpg",
+      objectPosition: "50% 50%",
+      desc: "Quà kỷ niệm doanh nghiệp mang dấu ấn riêng cho các dịp kỷ niệm thành lập, tri ân nhân sự gắn bó, đại hội và sự kiện đặc biệt.",
+      checks: ["Thiết kế trang trọng, phù hợp lễ kỷ niệm \u0026 vinh danh","Khắc laser/in UV logo, tên đơn vị và mốc thời gian","Kèm hộp quà lịch sự, bảo vệ an toàn khi trao tặng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTKN-05" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Quà kỷ niệm" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/qua-ky-niem-05.jpg"]
+    },
+    {
+      id: "qua-ky-niem-htkn-06",
+      group: "Quà tặng doanh nghiệp",
+      category: "Quà kỷ niệm",
+      title: "Quà kỷ niệm doanh nghiệp HTKN-06",
+      meta: "Quà tặng kỷ niệm thành lập · khắc logo & lời chúc riêng",
+      price: "Giá: Liên hệ",
+      image: "assets/images/qua-ky-niem-06.jpg",
+      objectPosition: "50% 50%",
+      desc: "Quà kỷ niệm doanh nghiệp mang dấu ấn riêng cho các dịp kỷ niệm thành lập, tri ân nhân sự gắn bó, đại hội và sự kiện đặc biệt.",
+      checks: ["Thiết kế trang trọng, phù hợp lễ kỷ niệm \u0026 vinh danh","Khắc laser/in UV logo, tên đơn vị và mốc thời gian","Kèm hộp quà lịch sự, bảo vệ an toàn khi trao tặng"],
+      specs: [
+        { k: "Mã sản phẩm", v: "HTKN-06" },
+        { k: "Danh mục", v: "Quà tặng doanh nghiệp / Quà kỷ niệm" },
+        { k: "Giá", v: "Liên hệ báo giá" }
+      ],
+      gallery: ["assets/images/qua-ky-niem-06.jpg"]
+    }
   ],
 
   heroSlides: [
